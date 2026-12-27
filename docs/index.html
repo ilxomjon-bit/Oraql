@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oraql — Maxfiylik siyosati</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+    line-height: 1.65;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  h1 { font-size: 1.6em; margin-top: 0.2em; }
+  h2 { font-size: 1.2em; margin-top: 1.8em; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.3em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.92em; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f5f5f5; }
+  code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  .updated { color: #666; font-size: 0.9em; }
+  a { color: #0b5fff; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #e8e8e8; }
+    th { background: #1e1e1e; }
+    th, td { border-color: #333; }
+    .updated { color: #aaa; }
+    a { color: #6aa5ff; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Oraql (Jarvis Assistant) — Maxfiylik siyosati</h1>
+<p class="updated">Oxirgi yangilanish: 2026-12-27</p>
+
+<p>Ushbu hujjat &laquo;Oraql&raquo; (kod nomi: Jarvis Assistant, <code>com.jarvis.assistant</code>)
+ilovasining foydalanuvchi ma'lumotlari bilan qanday ishlashini tushuntiradi.</p>
+
+<h2>1. Umumiy printsip</h2>
+<p>Oraql — <strong>qurilmada ishlaydigan</strong> (on-device) yordamchi. U hech qanday
+ma'lumotni ishlab chiquvchining serveriga yoki uchinchi shaxslarga
+<strong>yubormaydi</strong>, bitta istisnodan tashqari: foydalanuvchi AI yordamchisidan
+maslahat so'raganda, gaplashgan matn tanlangan AI xizmatiga (hozircha
+Anthropic Claude) yuboriladi — va bu har doim foydalanuvchining alohida
+tasdig'i (Ha/Yo'q dialogi) bilan amalga oshadi.</p>
+
+<h2>2. Ilova to'playdigan/ishlatadigan ma'lumotlar</h2>
+<table>
+<tr><th>Ma'lumot turi</th><th>Qayerda saqlanadi</th><th>Tashqariga yuboriladimi</th><th>Maqsad</th></tr>
+<tr><td>Ovoz (mikrofon orqali)</td><td>Vaqtinchalik, xotirada</td><td>Ha — faqat matnga aylantirish uchun, Google yoki Vosk (offline) xizmatiga</td><td>Foydalanuvchi buyrug'ini tushunish</td></tr>
+<tr><td>Ovoz &laquo;izi&raquo; (speaker embedding)</td><td>Qurilmada, shifrlangan (EncryptedSharedPreferences)</td><td>Yo'q, hech qachon</td><td>Yuqori xavfli amallarni faqat egasi so'raganini tekshirish</td></tr>
+<tr><td>Claude API kaliti</td><td>Qurilmada, shifrlangan</td><td>Faqat Anthropic API'ga (so'rov headerida)</td><td>AI xizmatiga ulanish</td></tr>
+<tr><td>Amallar tarixi (AuditLog)</td><td>Qurilmada, Room (mahalliy SQLite)</td><td>Yo'q, hech qachon</td><td>Foydalanuvchi o'z tarixini ko'rishi uchun</td></tr>
+<tr><td>Foydalanuvchi AI'ga yuborgan matn</td><td>—</td><td>Ha, faqat tanlangan AI xizmatiga, har safar alohida tasdiq bilan</td><td>AI'dan javob olish</td></tr>
+<tr><td>Kontaktlar soni (son, ism/raqam emas)</td><td>Faqat vaqtinchalik o'qiladi</td><td>Yo'q, hech qachon</td><td>Foydalanuvchi so'rasa, &laquo;nechta kontakt bor&raquo; deb aytish</td></tr>
+<tr><td>SMS matni/raqami</td><td>Faqat tizimning SMS ilovasiga oldindan to'ldirib uzatiladi — ilova o'zi SMS yubormaydi</td><td>Yo'q, ilova tomonidan yuborilmaydi; yuborishni foydalanuvchi SMS ilovasida o'zi tasdiqlaydi</td><td>Foydalanuvchi nomidan SMS loyihasini tayyorlash — yuborish faqat foydalanuvchi qo'li bilan</td></tr>
+</table>
+
+<h2>3. Hech qachon yig'ilmaydigan/yuborilmaydigan narsalar</h2>
+<ul>
+<li>Parollar, bank/to'lov ma'lumotlari</li>
+<li>Xom ovoz yozuvi doimiy saqlanmaydi (faqat matnga aylantirilgach o'chadi)</li>
+<li>Kontaktlar ro'yxatining o'zi (ism, raqam) hech qachon o'qilmaydi/chiqarilmaydi — faqat soni</li>
+<li>Joylashuv (GPS) — ilova umuman joylashuvni so'ramaydi</li>
+</ul>
+
+<h2>4. Foydalanuvchi nazorati</h2>
+<ul>
+<li>Har bir tizim amali (ilova ochish, SMS loyihasini ochish, sozlama o'zgartirish va h.k.) oldidan aniq &laquo;Ha/Yo'q&raquo; dialogi ko'rsatiladi.</li>
+<li>Foydalanuvchi istalgan vaqtda:
+  <ul>
+    <li>Amallar tarixini o'chirishi (&laquo;Tarixni tozalash&raquo; tugmasi),</li>
+    <li>Ovoz profilini o'chirishi,</li>
+    <li>Claude API kalitini o'chirishi,</li>
+    <li>Wake-word va offline modelni o'chirib qo'yishi mumkin.</li>
+  </ul>
+</li>
+</ul>
+
+<h2>5. Uchinchi tomon xizmatlari</h2>
+<ul>
+<li><strong>Anthropic Claude API</strong> — faqat foydalanuvchi tasdiqlagan xabarlar yuboriladi. <a href="https://www.anthropic.com/privacy">Anthropic maxfiylik siyosati</a></li>
+<li><strong>Google nutq-tanish xizmati</strong> (standart, onlayn rejimda) — ovoz Google'ga yuboriladi, matnga aylantirish uchun. <a href="https://policies.google.com/privacy">Google maxfiylik siyosati</a></li>
+<li><strong>Vosk (offline rejim)</strong> — hech narsa tashqariga yuborilmaydi, model qurilmada ishlaydi.</li>
+</ul>
+
+<h2>6. Bolalar maxfiyligi</h2>
+<p>Ilova 13 yoshdan kichik bolalarga qaratilmagan va ularning ma'lumotlarini ataylab yig'maydi.</p>
+
+<h2>7. Bog'lanish</h2>
+<p>Savollar uchun: <a href="mailto:ilxomjonusmanjonovichyusupov@gmail.com">ilxomjonusmanjonovichyusupov@gmail.com</a></p>
+
+</body>
+</html>
