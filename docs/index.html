@@ -35,7 +35,7 @@
 <body>
 
 <h1>Oraql (Jarvis Assistant) — Maxfiylik siyosati</h1>
-<p class="updated">Oxirgi yangilanish: 2026-12-27</p>
+<p class="updated">Oxirgi yangilanish: 2026-12-28</p>
 
 <p>Ushbu hujjat &laquo;Oraql&raquo; (kod nomi: Jarvis Assistant, <code>com.jarvis.assistant</code>)
 ilovasining foydalanuvchi ma'lumotlari bilan qanday ishlashini tushuntiradi.</p>
@@ -58,6 +58,8 @@ tasdig'i (Ha/Yo'q dialogi) bilan amalga oshadi.</p>
 <tr><td>Foydalanuvchi AI'ga yuborgan matn</td><td>—</td><td>Ha, faqat tanlangan AI xizmatiga, har safar alohida tasdiq bilan</td><td>AI'dan javob olish</td></tr>
 <tr><td>Kontaktlar soni (son, ism/raqam emas)</td><td>Faqat vaqtinchalik o'qiladi</td><td>Yo'q, hech qachon</td><td>Foydalanuvchi so'rasa, &laquo;nechta kontakt bor&raquo; deb aytish</td></tr>
 <tr><td>SMS matni/raqami</td><td>Faqat tizimning SMS ilovasiga oldindan to'ldirib uzatiladi — ilova o'zi SMS yubormaydi</td><td>Yo'q, ilova tomonidan yuborilmaydi; yuborishni foydalanuvchi SMS ilovasida o'zi tasdiqlaydi</td><td>Foydalanuvchi nomidan SMS loyihasini tayyorlash — yuborish faqat foydalanuvchi qo'li bilan</td></tr>
+<tr><td>Rejalar/eslatmalar (ovoz orqali yaratilgan)</td><td>Qurilmada, Room (mahalliy SQLite)</td><td>Yo'q, hech qachon</td><td>Foydalanuvchiga keyinroq eslatish, o'z rejalarini ko'rishi uchun</td></tr>
+<tr><td>Taqvim voqealari (ixtiyoriy, faqat ruxsat berilsa)</td><td>Qurilmaning o'zidagi taqvim ilovasi</td><td>Yo'q, hech qachon — faqat O'QILADI, o'zgartirilmaydi</td><td>Rejalarni mavjud taqvim bilan birga tahlil qilish ("bugun/bu hafta nima bor")</td></tr>
 </table>
 
 <h2>3. Hech qachon yig'ilmaydigan/yuborilmaydigan narsalar</h2>
@@ -76,14 +78,17 @@ tasdig'i (Ha/Yo'q dialogi) bilan amalga oshadi.</p>
     <li>Amallar tarixini o'chirishi (&laquo;Tarixni tozalash&raquo; tugmasi),</li>
     <li>Ovoz profilini o'chirishi,</li>
     <li>Claude API kalitini o'chirishi,</li>
-    <li>Wake-word va offline modelni o'chirib qo'yishi mumkin.</li>
+    <li>Wake-word va offline modelni o'chirib qo'yishi mumkin,</li>
+    <li>Rejalarini istalgan vaqt o'chirishi yoki bajarildi deb belgilashi,</li>
+    <li>Taqvim ruxsatini bermasligi yoki keyin bekor qilishi mumkin — bu ixtiyoriy.</li>
   </ul>
 </li>
 </ul>
 
 <h2>5. Uchinchi tomon xizmatlari</h2>
 <ul>
-<li><strong>Anthropic Claude API</strong> — faqat foydalanuvchi tasdiqlagan xabarlar yuboriladi. <a href="https://www.anthropic.com/privacy">Anthropic maxfiylik siyosati</a></li>
+<li><strong>Anthropic Claude API</strong> — asosiy AI xizmati, faqat foydalanuvchi tasdiqlagan xabarlar yuboriladi. <a href="https://www.anthropic.com/privacy">Anthropic maxfiylik siyosati</a></li>
+<li><strong>OpenAI (GPT) API</strong> — ixtiyoriy zaxira (fallback) xizmat, faqat Claude ishlamay qolgan va foydalanuvchi GPT kalitini kiritgan holatda ishlatiladi. <a href="https://openai.com/policies/privacy-policy">OpenAI maxfiylik siyosati</a></li>
 <li><strong>Google nutq-tanish xizmati</strong> (standart, onlayn rejimda) — ovoz Google'ga yuboriladi, matnga aylantirish uchun. <a href="https://policies.google.com/privacy">Google maxfiylik siyosati</a></li>
 <li><strong>Vosk (offline rejim)</strong> — hech narsa tashqariga yuborilmaydi, model qurilmada ishlaydi.</li>
 </ul>
