@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">Oraql کو آپ کے آلے کو کنٹرول کرنے کے لیے اس اجازت کی ضرورت ہے۔ ہر عمل کو الگ سے تصدیق کیا جاتا ہے۔</string>
+
+    <string name="main_intro">Oraql آپ کا آزاد معاون ہے۔ یہ آپ کی رضامندی کے بغیر کبھی کوئی کام نہیں کرتا اور آپ کا ذاتی ڈیٹا کبھی ظاہر نہیں کرتا۔</string>
+    <string name="open_accessibility_settings">رسائی کی ترتیبات کھولیں</string>
+    <string name="choose_language">زبان منتخب کریں</string>
+    <string name="view_history">تاریخ دیکھیں</string>
+    <string name="history_title">اعمال کی تاریخ</string>
+    <string name="history_empty">ابھی تک کوئی عمل درج نہیں ہوا۔</string>
+    <string name="history_clear">تاریخ صاف کریں</string>
+    <string name="history_clear_confirm">تمام اعمال کی تاریخ مستقل طور پر حذف ہو جائے گی۔ اس عمل کو واپس نہیں کیا جا سکتا۔ کیا آپ جاری رکھنا چاہتے ہیں؟</string>
+
+    <string name="consent_open_app">Oraql ایپ کھولنا چاہتا ہے: %1$s۔ کیا آپ اجازت دیتے ہیں؟</string>
+    <string name="consent_send_sms">Oraql ایک SMS بھیجنا چاہتا ہے۔ کیا آپ اجازت دیتے ہیں؟</string>
+    <string name="consent_open_url">Oraql یہ لنک کھولنا چاہتا ہے: %1$s۔ کیا آپ اجازت دیتے ہیں؟</string>
+    <string name="consent_send_to_ai">Oraql یہ پیغام ایک بیرونی AI سروس کو بھیجنا چاہتا ہے۔ جاری رکھیں؟</string>
+    <string name="consent_read_contacts">Oraql آپ کی رابطہ فہرست پڑھنا چاہتا ہے۔ کیا آپ اجازت دیتے ہیں؟</string>
+    <string name="consent_change_setting">Oraql ایک سسٹم ترتیب تبدیل کرنا چاہتا ہے۔ کیا آپ اجازت دیتے ہیں؟</string>
+    <string name="consent_warning_leaves_device">توجہ: یہ عمل ڈیٹا کو آلے سے باہر بھیجتا ہے۔</string>
+    <string name="consent_warning_high_risk">توجہ: یہ ایک زیادہ خطرناک عمل ہے۔</string>
+    <string name="action_approve">اجازت دیں</string>
+    <string name="action_deny">مسترد کریں</string>
+
+    <string name="stt_listen_error">معذرت، میں سمجھ نہیں سکا۔ براہ کرم دوبارہ کوشش کریں۔</string>
+    <string name="stt_permission_required">صوتی کنٹرول کے لیے مائیکروفون کی اجازت درکار ہے۔ ایپ کھولیں اور اجازت دیں۔</string>
+    <string name="speaker_mismatch">یہ عمل زیادہ خطرناک ہے اور میں تصدیق نہیں کر سکا کہ یہ آلے کے مالک کی آواز ہے، اس لیے میں یہ نہیں کروں گا۔</string>
+    <string name="accessibility_not_enabled">یہ عمل انجام دینے کے لیے، رسائی کی سروس فعال ہونی چاہیے۔</string>
+    <string name="voice_enroll_title">آواز کی رجسٹریشن</string>
+    <string name="voice_enroll_instruction">زیادہ خطرناک اعمال کی تصدیق صرف آپ کی آواز سے کرنے کے لیے، براہ کرم چند سیکنڈ بولیں۔</string>
+    <string name="voice_enroll_start">آواز کی ریکارڈنگ شروع کریں</string>
+    <string name="voice_enroll_in_progress">سن رہا ہوں… (تقریباً %1$d سیکنڈ)</string>
+    <string name="voice_enroll_success">آواز کامیابی سے رجسٹر ہو گئی۔</string>
+    <string name="voice_enroll_failed">آواز ریکارڈ نہیں ہو سکی۔ براہ کرم دوبارہ کوشش کریں۔</string>
+    <string name="voice_enroll_reset">آواز پروفائل حذف کریں</string>
+    <string name="voice_enrolled_status">✅ آواز پروفائل رجسٹرڈ ہے</string>
+    <string name="voice_not_enrolled_status">⚠️ ابھی تک کوئی آواز پروفائل نہیں ہے (زیادہ خطرناک اعمال آواز کی تصدیق کے بغیر انجام پائیں گے)</string>
+
+    <string name="foreground_channel_name">Oraql بیک گراؤنڈ موڈ</string>
+    <string name="foreground_channel_description">ظاہر کرتا ہے کہ Oraql بیک گراؤنڈ میں چل رہا ہے</string>
+    <string name="foreground_notification_text">Oraql تیار ہے — سننے کے لیے ٹیپ کریں</string>
+    <string name="foreground_action_talk">بولیں</string>
+    <string name="foreground_action_stop">روکیں</string>
+    <string name="service_start">Oraql کو بیک گراؤنڈ میں شروع کریں</string>
+    <string name="service_stop">Oraql کو روکیں</string>
+    <string name="service_push_to_talk">بولنے کے لیے دبائے رکھیں</string>
+    <string name="service_running_status">✅ Oraql بیک گراؤنڈ میں چل رہا ہے</string>
+    <string name="service_not_running_status">⚪ Oraql ابھی تک شروع نہیں ہوا</string>
+
+    <string name="wake_word_title">ویک ورڈ ("Oraql" کہہ کر بلانا)</string>
+    <string name="wake_word_warning">⚠️ فعال کرنے پر، Oraql مائیکروفون کے ذریعے مسلسل سنے گا اور ہر سننے کے چکر کو گوگل کی آن لائن تقریر شناخت سروس کو بھیجے گا۔ اس سے بیٹری کافی خرچ ہوتی ہے اور انٹرنیٹ کنکشن درکار ہوتا ہے۔ صرف اس وقت فعال کریں جب واقعی ضرورت ہو۔</string>
+    <string name="wake_word_enable">ویک ورڈ فعال کریں</string>
+    <string name="wake_word_disable">ویک ورڈ غیر فعال کریں</string>
+    <string name="wake_word_enabled_status">✅ ویک ورڈ فعال ہے — "Oraql" کہیں</string>
+    <string name="wake_word_disabled_status">⚪ ویک ورڈ بند ہے — مائیکروفون بٹن استعمال کریں</string>
+
+    <string name="offline_stt_title">آف لائن تقریر شناخت (انٹرنیٹ کے بغیر)</string>
+    <string name="offline_stt_not_supported">⚪ "%1$s" زبان کے لیے ابھی تک کوئی آف لائن ماڈل نہیں ہے (فی الحال صرف انگریزی اور روسی)۔</string>
+    <string name="offline_stt_not_downloaded">⚪ آف لائن ماڈل ڈاؤن لوڈ نہیں ہوا (تقریباً 40 MB، صرف ایک بار)۔</string>
+    <string name="offline_stt_downloaded_off">⚪ آف لائن ماڈل تیار ہے لیکن استعمال نہیں ہو رہا (فی الحال آن لائن موڈ)۔</string>
+    <string name="offline_stt_downloaded_on">✅ آف لائن موڈ فعال ہے — انٹرنیٹ کے بغیر کام کرتا ہے۔</string>
+    <string name="offline_stt_download_button">آف لائن ماڈل ڈاؤن لوڈ کریں (تقریباً 40 MB)</string>
+    <string name="offline_stt_downloading">ڈاؤن لوڈ ہو رہا ہے: %1$d%%</string>
+    <string name="offline_stt_download_failed">ماڈل ڈاؤن لوڈ نہیں ہو سکا۔ انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="offline_stt_download_success">ماڈل کامیابی سے ڈاؤن لوڈ ہو گیا۔</string>
+    <string name="offline_stt_enable">آف لائن موڈ پر جائیں</string>
+    <string name="offline_stt_disable">آن لائن موڈ پر واپس جائیں</string>
+    <string name="offline_stt_delete_model">ماڈل حذف کریں</string>
+
+    <string name="speaker_model_title">آواز کی تصدیق کے لیے نیورل نیٹ ورک ماڈل</string>
+    <string name="speaker_model_explanation">پہلے سے طے شدہ طور پر، Oraql آواز کی تصدیق ایک آسان (تخمینی) طریقے سے کرتا ہے۔ زیادہ درست تصدیق کے لیے، آپ اپنی خود کی speaker-embedding .tflite فائل درآمد کر سکتے ہیں۔</string>
+    <string name="speaker_model_installed_status">✅ ایک حقیقی نیورل نیٹ ورک ماڈل نصب ہے — زیادہ درست تصدیق استعمال ہو رہی ہے۔</string>
+    <string name="speaker_model_not_installed_status">⚪ فی الحال آسان (سپیکٹرل) طریقہ استعمال ہو رہا ہے۔</string>
+    <string name="speaker_model_import">.tflite ماڈل درآمد کریں</string>
+    <string name="speaker_model_import_success">ماڈل کامیابی سے درآمد ہو گیا۔ براہ کرم اپنی آواز دوبارہ رجسٹر کریں۔</string>
+    <string name="speaker_model_import_failed">ماڈل درآمد نہیں ہو سکا — فائل کا فارمیٹ غلط ہو سکتا ہے۔</string>
+    <string name="speaker_model_delete">ماڈل حذف کریں</string>
+    <string name="speaker_model_reenroll_notice">چونکہ ماڈل تبدیل ہو گیا ہے، پچھلی آواز پروفائل اب میل نہیں کھاتی — براہ کرم دوبارہ رجسٹر کریں۔</string>
+    <string name="ai_declined_by_user">سمجھ گیا، میں یہ AI کو نہیں بھیجوں گا۔</string>
+    <string name="ai_unreachable">فی الحال کسی بھی AI سروس سے رابطہ نہیں ہو سکا۔ بعد میں دوبارہ کوشش کریں۔</string>
+    <string name="ai_no_keys_configured">ابھی تک کوئی AI API کلید درج نہیں کی گئی۔ براہ کرم ایپ کی مرکزی اسکرین پر Claude یا GPT کلید درج کریں۔</string>
+    <string name="ai_no_internet">ایسا لگتا ہے کہ انٹرنیٹ کنکشن نہیں ہے۔ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="ai_invalid_key">درج کردہ API کلید غلط یا میعاد ختم لگتی ہے۔ براہ کرم چیک کر کے دوبارہ درج کریں۔</string>
+    <string name="ai_rate_limited">AI سروس کو فی الحال بہت زیادہ درخواستیں مل رہی ہیں۔ تھوڑی دیر انتظار کر کے دوبارہ کوشش کریں۔</string>
+
+    <string name="onboarding_language_title">خوش آمدید!</string>
+    <string name="onboarding_language_explanation">پہلے، آپ Oraql سے کس زبان میں بات کرنا چاہتے ہیں؟</string>
+    <string name="onboarding_accessibility_title">آلے کا کنٹرول</string>
+    <string name="onboarding_accessibility_explanation">Oraql کو ایپس کھولنے اور بٹن دبانے کے لیے رسائی کی سروس فعال ہونی چاہیے۔ یہ اختیاری ہے — آپ اسے بعد میں بھی فعال کر سکتے ہیں۔ ہر عمل سے پہلے آپ کی رضامندی الگ سے مانگی جائے گی۔</string>
+    <string name="onboarding_microphone_title">صوتی کنٹرول</string>
+    <string name="onboarding_microphone_explanation">بول کر ہدایات دینے کے لیے مائیکروفون کی اجازت درکار ہے۔</string>
+    <string name="onboarding_microphone_grant">مائیکروفون کی اجازت دیں</string>
+    <string name="onboarding_api_key_title">AI سروس</string>
+    <string name="onboarding_api_key_explanation">Oraql کو ذہین جوابات دینے کے لیے Claude API کلید درکار ہے (anthropic.com سے حاصل کریں)۔ آپ اسے بعد میں بھی درج کر سکتے ہیں۔</string>
+    <string name="onboarding_next">اگلا</string>
+    <string name="onboarding_skip">نظر انداز کریں</string>
+    <string name="onboarding_finish">مکمل</string>
+
+    <string name="plan_reminder_channel_name">Oraql — منصوبہ یاد دہانیاں</string>
+    <string name="plan_reminder_title">Oraql یاد دہانی</string>
+    <string name="plan_created">منصوبہ محفوظ ہو گیا۔</string>
+    <string name="plan_invalid_datetime">معذرت، میں تاریخ/وقت نہیں سمجھ سکا۔ براہ کرم زیادہ واضح طور پر بتائیں۔</string>
+    <string name="plans_title">منصوبے</string>
+    <string name="plans_empty">ابھی تک کوئی منصوبہ نہیں ہے۔ Oraql کو آواز سے بتائیں، مثلاً: "کل 9 بجے میری میٹنگ ہے، مجھے یاد دلانا"۔</string>
+    <string name="plans_delete">حذف کریں</string>
+    <string name="plans_mark_done">مکمل کے طور پر نشان زد کریں</string>
+    <string name="plans_calendar_permission_explanation">منصوبوں کے ساتھ کیلنڈر کی تقریبات کا تجزیہ کرنے کے لیے Oraql کو کیلنڈر کی اجازت درکار ہے (صرف پڑھنا، کبھی تبدیل نہیں کرتا)۔ یہ اختیاری ہے۔</string>
+    <string name="plans_grant_calendar_permission">کیلنڈر کی اجازت دیں</string>
+    <string name="view_plans">منصوبے دیکھیں</string>
+    <string name="privacy_policy">رازداری کی پالیسی</string>
+    <string name="biometric_lock_prompt_subtitle">جاری رکھنے کے لیے اپنی شناخت کی تصدیق کریں</string>
+
+    <string name="action_desc_open_app">ایپ "%1$s" کھولیں</string>
+    <string name="action_desc_send_sms">ایس ایم ایس بھیجیں: "%1$s" → %2$s</string>
+    <string name="action_desc_tap_on_screen">اسکرین پر ٹیپ کریں: %1$s</string>
+    <string name="action_desc_open_url">ویب پیج کھولیں: %1$s</string>
+    <string name="action_desc_send_text_to_ai">تجزیہ کے لیے متن AI سرور کو بھیجیں: "%1$s"</string>
+    <string name="action_desc_read_contacts">رابطوں کی فہرست پڑھیں</string>
+    <string name="action_desc_change_setting">سسٹم کی ترتیب تبدیل کریں: %1$s</string>
+    <string name="action_desc_create_plan">منصوبہ شامل کریں: "%1$s" — %2$s</string>
+    <string name="action_desc_show_plans">منصوبے دکھائیں: %1$s</string>
+    <string name="action_desc_web_search">انٹرنیٹ پر تلاش کریں: "%1$s"</string>
+</resources>

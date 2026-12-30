@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">Oraql\'ın cihazınızı kontrol edebilmesi için bu izne ihtiyacı var. Her eylem ayrı ayrı onaylanır.</string>
+
+    <string name="main_intro">Oraql sizin bağımsız asistanınızdır. Onayınız olmadan hiçbir işlem yapmaz ve kişisel verilerinizi asla paylaşmaz.</string>
+    <string name="open_accessibility_settings">Erişilebilirlik ayarlarını aç</string>
+    <string name="choose_language">Dili seçin</string>
+    <string name="view_history">Geçmişi görüntüle</string>
+    <string name="history_title">İşlem geçmişi</string>
+    <string name="history_empty">Henüz hiçbir işlem kaydedilmedi.</string>
+    <string name="history_clear">Geçmişi temizle</string>
+    <string name="history_clear_confirm">Tüm işlem geçmişi kalıcı olarak silinecek. Bu işlem geri alınamaz. Devam etmek istiyor musunuz?</string>
+
+    <string name="consent_open_app">Oraql şu uygulamayı açmak istiyor: %1$s. İzin veriyor musunuz?</string>
+    <string name="consent_send_sms">Oraql bir SMS göndermek istiyor. İzin veriyor musunuz?</string>
+    <string name="consent_open_url">Oraql şu bağlantıyı açmak istiyor: %1$s. İzin veriyor musunuz?</string>
+    <string name="consent_send_to_ai">Oraql bu mesajı harici bir yapay zeka servisine göndermek istiyor. Devam edilsin mi?</string>
+    <string name="consent_read_contacts">Oraql kişi listenizi okumak istiyor. İzin veriyor musunuz?</string>
+    <string name="consent_change_setting">Oraql bir sistem ayarını değiştirmek istiyor. İzin veriyor musunuz?</string>
+    <string name="consent_warning_leaves_device">Dikkat: bu işlem verileri cihaz dışına gönderir.</string>
+    <string name="consent_warning_high_risk">Dikkat: bu yüksek riskli bir işlemdir.</string>
+    <string name="action_approve">İzin ver</string>
+    <string name="action_deny">Reddet</string>
+
+    <string name="stt_listen_error">Üzgünüm, anlayamadım. Lütfen tekrar deneyin.</string>
+    <string name="stt_permission_required">Sesli kontrol için mikrofon izni gereklidir. Uygulamayı açıp izin verin.</string>
+    <string name="speaker_mismatch">Bu işlem yüksek riskli ve cihaz sahibinin sesi olduğunu doğrulayamadım, bu yüzden gerçekleştirmeyeceğim.</string>
+    <string name="accessibility_not_enabled">Bu işlemi gerçekleştirmek için erişilebilirlik hizmetinin etkin olması gerekir.</string>
+    <string name="voice_enroll_title">Ses kaydı</string>
+    <string name="voice_enroll_instruction">Yüksek riskli işlemleri yalnızca sesinizle onaylamak için birkaç saniye konuşun.</string>
+    <string name="voice_enroll_start">Ses kaydını başlat</string>
+    <string name="voice_enroll_in_progress">Dinleniyor… (yaklaşık %1$d saniye)</string>
+    <string name="voice_enroll_success">Ses başarıyla kaydedildi.</string>
+    <string name="voice_enroll_failed">Ses kaydedilemedi. Lütfen tekrar deneyin.</string>
+    <string name="voice_enroll_reset">Ses profilini sil</string>
+    <string name="voice_enrolled_status">✅ Ses profili kayıtlı</string>
+    <string name="voice_not_enrolled_status">⚠️ Henüz ses profili yok (yüksek riskli işlemler ses doğrulaması olmadan yürütülecek)</string>
+
+    <string name="foreground_channel_name">Oraql arka plan modu</string>
+    <string name="foreground_channel_description">Oraql\'ın arka planda çalıştığını gösterir</string>
+    <string name="foreground_notification_text">Oraql hazır — dinlemeye başlamak için dokunun</string>
+    <string name="foreground_action_talk">Konuş</string>
+    <string name="foreground_action_stop">Durdur</string>
+    <string name="service_start">Oraql\'ı arka planda başlat</string>
+    <string name="service_stop">Oraql\'ı durdur</string>
+    <string name="service_push_to_talk">Konuşmak için basılı tutun</string>
+    <string name="service_running_status">✅ Oraql arka planda çalışıyor</string>
+    <string name="service_not_running_status">⚪ Oraql henüz başlatılmadı</string>
+
+    <string name="wake_word_title">Uyandırma kelimesi ("Oraql" diye çağırma)</string>
+    <string name="wake_word_warning">⚠️ Etkinleştirilirse, Oraql mikrofon aracılığıyla sürekli dinler ve her dinleme döngüsünü Google\'ın çevrimiçi ses tanıma hizmetine gönderir. Bu, pili belirgin şekilde tüketir ve internet bağlantısı gerektirir. Yalnızca gerçekten ihtiyacınız varsa etkinleştirin.</string>
+    <string name="wake_word_enable">Uyandırma kelimesini etkinleştir</string>
+    <string name="wake_word_disable">Uyandırma kelimesini devre dışı bırak</string>
+    <string name="wake_word_enabled_status">✅ Uyandırma kelimesi etkin — "Oraql" deyin</string>
+    <string name="wake_word_disabled_status">⚪ Uyandırma kelimesi kapalı — mikrofon düğmesini kullanın</string>
+
+    <string name="offline_stt_title">Çevrimdışı ses tanıma (internetsiz)</string>
+    <string name="offline_stt_not_supported">⚪ "%1$s" dili için henüz çevrimdışı model yok (şimdilik sadece İngilizce ve Rusça).</string>
+    <string name="offline_stt_not_downloaded">⚪ Çevrimdışı model indirilmedi (yaklaşık 40 MB, sadece bir kez).</string>
+    <string name="offline_stt_downloaded_off">⚪ Çevrimdışı model hazır ama kullanılmıyor (şu anda çevrimiçi mod).</string>
+    <string name="offline_stt_downloaded_on">✅ Çevrimdışı mod etkin — internetsiz çalışır.</string>
+    <string name="offline_stt_download_button">Çevrimdışı modeli indir (yaklaşık 40 MB)</string>
+    <string name="offline_stt_downloading">İndiriliyor: %1$d%%</string>
+    <string name="offline_stt_download_failed">Model indirilemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="offline_stt_download_success">Model başarıyla indirildi.</string>
+    <string name="offline_stt_enable">Çevrimdışı moda geç</string>
+    <string name="offline_stt_disable">Çevrimiçi moda dön</string>
+    <string name="offline_stt_delete_model">Modeli sil</string>
+
+    <string name="speaker_model_title">Ses doğrulama için sinir ağı modeli</string>
+    <string name="speaker_model_explanation">Varsayılan olarak Oraql sesi basitleştirilmiş (yaklaşık) bir yöntemle doğrular. Daha hassas doğrulama için kendi hazırladığınız speaker-embedding .tflite dosyasını içe aktarabilirsiniz.</string>
+    <string name="speaker_model_installed_status">✅ Gerçek bir sinir ağı modeli yüklendi — daha hassas doğrulama kullanılıyor.</string>
+    <string name="speaker_model_not_installed_status">⚪ Şu anda basitleştirilmiş (spektral) yöntem kullanılıyor.</string>
+    <string name="speaker_model_import">.tflite modelini içe aktar</string>
+    <string name="speaker_model_import_success">Model başarıyla içe aktarıldı. Sesinizi tekrar kaydedin.</string>
+    <string name="speaker_model_import_failed">Model içe aktarılamadı — dosya yanlış formatta olabilir.</string>
+    <string name="speaker_model_delete">Modeli sil</string>
+    <string name="speaker_model_reenroll_notice">Model değiştiği için önceki ses profili artık eşleşmiyor — lütfen tekrar kaydolun.</string>
+    <string name="ai_declined_by_user">Anlaşıldı, bunu yapay zekaya göndermeyeceğim.</string>
+    <string name="ai_unreachable">Şu anda hiçbir yapay zeka servisine bağlanılamıyor. Daha sonra tekrar deneyin.</string>
+    <string name="ai_no_keys_configured">Henüz hiçbir yapay zeka API anahtarı girilmedi. Lütfen uygulamanın ana ekranında bir Claude veya GPT anahtarı girin.</string>
+    <string name="ai_no_internet">İnternet bağlantısı yok gibi görünüyor. Bağlantıyı kontrol edip tekrar deneyin.</string>
+    <string name="ai_invalid_key">Girilen API anahtarı yanlış veya süresi dolmuş görünüyor. Kontrol edip tekrar girin.</string>
+    <string name="ai_rate_limited">Yapay zeka servisi şu anda çok fazla istek alıyor. Biraz bekleyip tekrar deneyin.</string>
+
+    <string name="onboarding_language_title">Hoş geldiniz!</string>
+    <string name="onboarding_language_explanation">Önce, Oraql ile hangi dilde konuşmak istersiniz?</string>
+    <string name="onboarding_accessibility_title">Cihaz kontrolü</string>
+    <string name="onboarding_accessibility_explanation">Oraql\'ın uygulama açabilmesi ve düğmelere basabilmesi için erişilebilirlik hizmetinin etkin olması gerekir. Bu isteğe bağlıdır — daha sonra da etkinleştirebilirsiniz. Her işlemden önce ayrı ayrı izniniz istenecektir.</string>
+    <string name="onboarding_microphone_title">Sesli kontrol</string>
+    <string name="onboarding_microphone_explanation">Sesli komut vermek için mikrofon izni gereklidir.</string>
+    <string name="onboarding_microphone_grant">Mikrofon iznini ver</string>
+    <string name="onboarding_api_key_title">Yapay zeka servisi</string>
+    <string name="onboarding_api_key_explanation">Oraql\'ın akıllı yanıtlar verebilmesi için Claude API anahtarına ihtiyacı var (anthropic.com adresinden alınır). Daha sonra da girebilirsiniz.</string>
+    <string name="onboarding_next">İleri</string>
+    <string name="onboarding_skip">Atla</string>
+    <string name="onboarding_finish">Bitti</string>
+
+    <string name="plan_reminder_channel_name">Oraql — plan hatırlatmaları</string>
+    <string name="plan_reminder_title">Oraql hatırlatması</string>
+    <string name="plan_created">Plan kaydedildi.</string>
+    <string name="plan_invalid_datetime">Üzgünüm, tarihi/saati anlayamadım. Lütfen daha net söyleyin.</string>
+    <string name="plans_title">Planlar</string>
+    <string name="plans_empty">Henüz hiçbir plan yok. Oraql\'a sesli söyleyin, örneğin: "yarın saat 9\'da toplantım var, hatırlat".</string>
+    <string name="plans_delete">Sil</string>
+    <string name="plans_mark_done">Tamamlandı olarak işaretle</string>
+    <string name="plans_calendar_permission_explanation">Oraql\'ın takvim etkinliklerini planlarla birlikte analiz edebilmesi için takvim izni gereklidir (sadece okuma, asla değiştirmez). Bu isteğe bağlıdır.</string>
+    <string name="plans_grant_calendar_permission">Takvim iznini ver</string>
+    <string name="view_plans">Planları görüntüle</string>
+    <string name="privacy_policy">Gizlilik Politikası</string>
+    <string name="biometric_lock_prompt_subtitle">Devam etmek için kimliğinizi doğrulayın</string>
+
+    <string name="action_desc_open_app">"%1$s" uygulamasını aç</string>
+    <string name="action_desc_send_sms">SMS gönder: "%1$s" → %2$s</string>
+    <string name="action_desc_tap_on_screen">Ekrana dokun: %1$s</string>
+    <string name="action_desc_open_url">Web sayfasını aç: %1$s</string>
+    <string name="action_desc_send_text_to_ai">Analiz için metni yapay zeka sunucusuna gönder: "%1$s"</string>
+    <string name="action_desc_read_contacts">Kişi listesini oku</string>
+    <string name="action_desc_change_setting">Sistem ayarını değiştir: %1$s</string>
+    <string name="action_desc_create_plan">Plan ekle: "%1$s" — %2$s</string>
+    <string name="action_desc_show_plans">Planları göster: %1$s</string>
+    <string name="action_desc_web_search">İnternette ara: "%1$s"</string>
+</resources>

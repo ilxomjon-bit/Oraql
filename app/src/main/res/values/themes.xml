@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Oraql brend mavzusi — DayNight: kunduzi och, tunda to'q ko'k-binafsha
+         ko'rinish, Android'ning o'zidagi "Dark theme" sozlamasiga (jumladan
+         "Avtomatik jadval — kun chiqishi/botishi") avtomatik ergashadi.
+         Ranglarning o'zi values/colors.xml (kun) va values-night/colors.xml
+         (tun)da aniqlanadi — shu fayl ikkalasida ham bir xil. -->
+    <style name="Theme.Jarvis" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/oraql_accent</item>
+        <item name="colorPrimaryDark">@color/oraql_bg_dark</item>
+        <item name="colorAccent">@color/oraql_accent</item>
+        <item name="colorSecondary">@color/oraql_accent</item>
+        <item name="android:colorBackground">@color/oraql_bg_dark</item>
+        <item name="android:textColorPrimary">@color/oraql_text_primary</item>
+        <item name="android:textColorSecondary">@color/oraql_text_secondary</item>
+        <item name="android:statusBarColor">@color/oraql_bg_dark</item>
+        <item name="android:navigationBarColor">@color/oraql_bg_dark</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+</resources>

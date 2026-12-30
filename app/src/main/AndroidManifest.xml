@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Har bir ruxsat runtime'da alohida tushuntirish bilan so'raladi -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Action.SendSms endi SEND_SMS so'ramaydi: tizimning SMS ilovasini
+         ACTION_SENDTO orqali oldindan to'ldirilgan holda ochadi, yuborishni
+         foydalanuvchi o'zi bosadi. Google Play SEND_SMS ruxsatini deyarli
+         faqat standart SMS ilovalariga qoldiradi (docs/play-store/permissions-justification.md). -->
+    <!-- Action.ReadContacts uchun — faqat mahalliy o'qish, hech qayerga yuborilmaydi -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <!-- Action.ChangeSystemSetting uchun — bu "maxsus" ruxsat, runtime so'rovlar
+         bilan emas, Settings.ACTION_MANAGE_WRITE_SETTINGS orqali beriladi -->
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <!-- Rejalar funksiyasi uchun — qurilma taqvimini FAQAT o'qiydi, hech qachon
+         yozmaydi/o'zgartirmaydi (plans/CalendarReader.kt). Ixtiyoriy: berilmasa,
+         Oraql shunchaki taqvim voqealarisiz, faqat o'z rejalari bilan ishlaydi. -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+
+    <application
+        android:name=".JarvisApplication"
+        android:allowBackup="false"
+        android:supportsRtl="true"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@style/Theme.Jarvis">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Deep link: boshqa ilovalar yoki veb-sahifa "oraql://open"
+                 havolasi orqali Oraqlni ochishi mumkin (masalan, veb-saytdan
+                 "Oraqlda ochish" tugmasi). Hech qanday maxsus ma'lumot
+                 yubormaydi — shunchaki ilovani oldinga olib chiqadi. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="oraql" android:host="open" />
+            </intent-filter>
+        </activity>
+
+        <!-- Faqat o'qish uchun: AuditLog (Room) orqali saqlangan amallar tarixi -->
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false"
+            android:label="@string/history_title" />
+
+        <!-- Birinchi ishga tushirishda bosqichma-bosqich sozlash (MainActivity yo'naltiradi) -->
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false" />
+
+        <!-- Rejalar ro'yxati (ko'rish/o'chirish/bajarildi deb belgilash) -->
+        <activity
+            android:name=".PlansActivity"
+            android:exported="false"
+            android:label="@string/plans_title" />
+
+        <!-- Reja vaqti kelganda PlanScheduler orqali tetiklanadi (plans/*.kt) -->
+        <receiver
+            android:name=".plans.PlanReminderReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.jarvis.assistant.ACTION_PLAN_REMINDER" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Bosh ekran vidjeti — tezkor kirish uchun (widget/OraqlWidgetProvider.kt) -->
+        <receiver
+            android:name=".widget.OraqlWidgetProvider"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/oraql_widget_info" />
+        </receiver>
+
+        <!--
+          AccessibilityService: tizim darajasida amallarni bajarish uchun.
+          Foydalanuvchi buni Sozlamalar > Accessibility bo'limida o'zi yoqadi —
+          bu Android talabi, ilova majburlab yoqolmaydi.
+        -->
+        <service
+            android:name=".accessibility.JarvisAccessibilityService"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <!--
+          Jarvis'ni ekran o'chirilgan/ilova fonga o'tgan holatda ham tirik
+          ushlab turadigan foreground service. foregroundServiceType="microphone"
+          Android 14 (API 34)dan majburiy — FOREGROUND_SERVICE_MICROPHONE
+          ruxsati allaqachon yuqorida e'lon qilingan.
+        -->
+        <service
+            android:name=".service.JarvisForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+    </application>
+</manifest>

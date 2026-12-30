@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">يحتاج Oraql إلى هذا الإذن للتحكم في جهازك. يتم تأكيد كل إجراء على حدة.</string>
+
+    <string name="main_intro">Oraql هو مساعدك المستقل. لا يقوم بأي إجراء دون موافقتك، ولا يشارك بياناتك الشخصية أبدًا.</string>
+    <string name="open_accessibility_settings">فتح إعدادات إمكانية الوصول</string>
+    <string name="choose_language">اختر اللغة</string>
+    <string name="view_history">عرض السجل</string>
+    <string name="history_title">سجل الإجراءات</string>
+    <string name="history_empty">لم يتم تسجيل أي إجراء بعد.</string>
+    <string name="history_clear">مسح السجل</string>
+    <string name="history_clear_confirm">سيتم حذف جميع سجلات الإجراءات نهائيًا. لا يمكن التراجع عن هذا الإجراء. هل تريد المتابعة؟</string>
+
+    <string name="consent_open_app">يريد Oraql فتح التطبيق: %1$s. هل تسمح؟</string>
+    <string name="consent_send_sms">يريد Oraql إرسال رسالة نصية. هل تسمح؟</string>
+    <string name="consent_open_url">يريد Oraql فتح هذا الرابط: %1$s. هل تسمح؟</string>
+    <string name="consent_send_to_ai">يريد Oraql إرسال هذه الرسالة إلى خدمة ذكاء اصطناعي خارجية. هل تريد المتابعة؟</string>
+    <string name="consent_read_contacts">يريد Oraql قراءة قائمة جهات الاتصال الخاصة بك. هل تسمح؟</string>
+    <string name="consent_change_setting">يريد Oraql تغيير إعداد نظام. هل تسمح؟</string>
+    <string name="consent_warning_leaves_device">تنبيه: يرسل هذا الإجراء بيانات خارج الجهاز.</string>
+    <string name="consent_warning_high_risk">تنبيه: هذا إجراء عالي الخطورة.</string>
+    <string name="action_approve">السماح</string>
+    <string name="action_deny">الرفض</string>
+
+    <string name="stt_listen_error">عذرًا، لم أستطع الفهم. يرجى المحاولة مرة أخرى.</string>
+    <string name="stt_permission_required">يتطلب التحكم الصوتي إذن الميكروفون. افتح التطبيق وامنح الإذن.</string>
+    <string name="speaker_mismatch">هذا الإجراء عالي الخطورة، ولم أتمكن من التأكد من أن الصوت هو صوت مالك الجهاز، لذا لن أنفذه.</string>
+    <string name="accessibility_not_enabled">لتنفيذ هذا الإجراء، يجب تفعيل خدمة إمكانية الوصول.</string>
+    <string name="voice_enroll_title">تسجيل الصوت</string>
+    <string name="voice_enroll_instruction">لتأكيد الإجراءات عالية الخطورة بصوتك فقط، يرجى التحدث لبضع ثوانٍ.</string>
+    <string name="voice_enroll_start">بدء تسجيل الصوت</string>
+    <string name="voice_enroll_in_progress">أستمع… (حوالي %1$d ثانية)</string>
+    <string name="voice_enroll_success">تم تسجيل الصوت بنجاح.</string>
+    <string name="voice_enroll_failed">تعذر تسجيل الصوت. يرجى المحاولة مرة أخرى.</string>
+    <string name="voice_enroll_reset">حذف الملف الصوتي</string>
+    <string name="voice_enrolled_status">✅ تم تسجيل الملف الصوتي</string>
+    <string name="voice_not_enrolled_status">⚠️ لا يوجد ملف صوتي بعد (ستُنفَّذ الإجراءات عالية الخطورة دون التحقق من الصوت)</string>
+
+    <string name="foreground_channel_name">وضع Oraql في الخلفية</string>
+    <string name="foreground_channel_description">يشير إلى أن Oraql يعمل في الخلفية</string>
+    <string name="foreground_notification_text">Oraql جاهز — اضغط للاستماع</string>
+    <string name="foreground_action_talk">تحدث</string>
+    <string name="foreground_action_stop">إيقاف</string>
+    <string name="service_start">تشغيل Oraql في الخلفية</string>
+    <string name="service_stop">إيقاف Oraql</string>
+    <string name="service_push_to_talk">اضغط مع الاستمرار للتحدث</string>
+    <string name="service_running_status">✅ Oraql يعمل في الخلفية</string>
+    <string name="service_not_running_status">⚪ لم يتم تشغيل Oraql بعد</string>
+
+    <string name="wake_word_title">كلمة التنبيه (نداء "Oraql")</string>
+    <string name="wake_word_warning">⚠️ عند التفعيل، سيستمع Oraql باستمرار عبر الميكروفون ويرسل كل دورة استماع إلى خدمة التعرف على الصوت عبر الإنترنت من Google. يستهلك هذا البطارية بشكل ملحوظ ويتطلب اتصالاً بالإنترنت. فعّله فقط إذا كنت بحاجة إليه فعلاً.</string>
+    <string name="wake_word_enable">تفعيل كلمة التنبيه</string>
+    <string name="wake_word_disable">تعطيل كلمة التنبيه</string>
+    <string name="wake_word_enabled_status">✅ كلمة التنبيه مفعّلة — قل "Oraql"</string>
+    <string name="wake_word_disabled_status">⚪ كلمة التنبيه معطّلة — استخدم زر الميكروفون</string>
+
+    <string name="offline_stt_title">التعرف على الصوت دون اتصال</string>
+    <string name="offline_stt_not_supported">⚪ لا يوجد بعد نموذج دون اتصال للغة "%1$s" (حاليًا الإنجليزية والروسية فقط).</string>
+    <string name="offline_stt_not_downloaded">⚪ لم يتم تنزيل النموذج دون اتصال (حوالي 40 ميغابايت، مرة واحدة فقط).</string>
+    <string name="offline_stt_downloaded_off">⚪ النموذج دون اتصال جاهز، لكنه غير مستخدم حاليًا (الوضع عبر الإنترنت مفعّل الآن).</string>
+    <string name="offline_stt_downloaded_on">✅ تم تفعيل الوضع دون اتصال — يعمل بدون إنترنت.</string>
+    <string name="offline_stt_download_button">تنزيل النموذج دون اتصال (حوالي 40 ميغابايت)</string>
+    <string name="offline_stt_downloading">جارٍ التنزيل: %1$d%%</string>
+    <string name="offline_stt_download_failed">تعذر تنزيل النموذج. تحقق من اتصال الإنترنت وحاول مرة أخرى.</string>
+    <string name="offline_stt_download_success">تم تنزيل النموذج بنجاح.</string>
+    <string name="offline_stt_enable">التبديل إلى الوضع دون اتصال</string>
+    <string name="offline_stt_disable">العودة إلى الوضع عبر الإنترنت</string>
+    <string name="offline_stt_delete_model">حذف النموذج</string>
+
+    <string name="speaker_model_title">نموذج الشبكة العصبية للتحقق من الصوت</string>
+    <string name="speaker_model_explanation">بشكل افتراضي، يتحقق Oraql من الصوت باستخدام طريقة مبسّطة (تقريبية). للحصول على تحقق أكثر دقة، يمكنك استيراد ملف .tflite الخاص بك من نوع speaker-embedding.</string>
+    <string name="speaker_model_installed_status">✅ تم تثبيت نموذج شبكة عصبية حقيقي — يُستخدم تحقق أكثر دقة.</string>
+    <string name="speaker_model_not_installed_status">⚪ يتم حاليًا استخدام الطريقة المبسّطة (الطيفية).</string>
+    <string name="speaker_model_import">استيراد نموذج .tflite</string>
+    <string name="speaker_model_import_success">تم استيراد النموذج بنجاح. يرجى إعادة تسجيل صوتك.</string>
+    <string name="speaker_model_import_failed">تعذر استيراد النموذج — قد يكون تنسيق الملف غير صحيح.</string>
+    <string name="speaker_model_delete">حذف النموذج</string>
+    <string name="speaker_model_reenroll_notice">نظرًا لتغيير النموذج، لم يعد الملف الصوتي السابق متطابقًا — يرجى إعادة التسجيل.</string>
+    <string name="ai_declined_by_user">حسنًا، لن أرسل هذا إلى الذكاء الاصطناعي.</string>
+    <string name="ai_unreachable">تعذر الاتصال بأي خدمة ذكاء اصطناعي حاليًا. يرجى المحاولة لاحقًا.</string>
+    <string name="ai_no_keys_configured">لم يتم إدخال أي مفتاح API للذكاء الاصطناعي بعد. يرجى إدخال مفتاح Claude أو GPT في الشاشة الرئيسية للتطبيق.</string>
+    <string name="ai_no_internet">يبدو أنه لا يوجد اتصال بالإنترنت. تحقق من الاتصال وحاول مرة أخرى.</string>
+    <string name="ai_invalid_key">يبدو أن مفتاح API المُدخل غير صحيح أو منتهي الصلاحية. يرجى التحقق منه وإعادة إدخاله.</string>
+    <string name="ai_rate_limited">تتلقى خدمة الذكاء الاصطناعي حاليًا عددًا كبيرًا جدًا من الطلبات. يرجى الانتظار قليلاً والمحاولة مرة أخرى.</string>
+
+    <string name="onboarding_language_title">أهلاً بك!</string>
+    <string name="onboarding_language_explanation">أولاً، بأي لغة تريد التحدث مع Oraql؟</string>
+    <string name="onboarding_accessibility_title">التحكم في الجهاز</string>
+    <string name="onboarding_accessibility_explanation">يحتاج Oraql إلى تفعيل خدمة إمكانية الوصول لفتح التطبيقات والضغط على الأزرار. هذا اختياري — يمكنك تفعيله لاحقًا أيضًا. سيُطلب منك إذن منفصل قبل كل إجراء.</string>
+    <string name="onboarding_microphone_title">التحكم الصوتي</string>
+    <string name="onboarding_microphone_explanation">يلزم إذن الميكروفون لإعطاء الأوامر الصوتية.</string>
+    <string name="onboarding_microphone_grant">منح إذن الميكروفون</string>
+    <string name="onboarding_api_key_title">خدمة الذكاء الاصطناعي</string>
+    <string name="onboarding_api_key_explanation">يحتاج Oraql إلى مفتاح Claude API (يُحصل عليه من anthropic.com) لتقديم إجابات ذكية. يمكنك أيضًا إدخاله لاحقًا.</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_finish">تم</string>
+    <string name="plan_reminder_channel_name">Oraql — تذكيرات الخطط</string>
+    <string name="plan_reminder_title">تذكير Oraql</string>
+    <string name="plan_created">تم حفظ الخطة.</string>
+    <string name="plan_invalid_datetime">عذرًا، لم أتمكن من فهم التاريخ/الوقت. يرجى القول بوضوح أكبر.</string>
+    <string name="plans_title">الخطط</string>
+    <string name="plans_empty">لا توجد خطط بعد. أخبر Oraql صوتيًا، على سبيل المثال: "لدي اجتماع غدًا الساعة 9، ذكّرني".</string>
+    <string name="plans_delete">حذف</string>
+    <string name="plans_mark_done">وضع علامة كمكتمل</string>
+    <string name="plans_calendar_permission_explanation">يحتاج Oraql إلى إذن التقويم (للقراءة فقط، لا يعدّله أبدًا) لتحليل أحداث التقويم مع الخطط. هذا اختياري.</string>
+    <string name="plans_grant_calendar_permission">منح إذن التقويم</string>
+    <string name="view_plans">عرض الخطط</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="biometric_lock_prompt_subtitle">قم بتأكيد هويتك للمتابعة</string>
+
+    <string name="action_desc_open_app">فتح تطبيق "%1$s"</string>
+    <string name="action_desc_send_sms">إرسال رسالة نصية: "%1$s" → %2$s</string>
+    <string name="action_desc_tap_on_screen">النقر على الشاشة: %1$s</string>
+    <string name="action_desc_open_url">فتح صفحة الويب: %1$s</string>
+    <string name="action_desc_send_text_to_ai">إرسال النص إلى خادم الذكاء الاصطناعي للتحليل: "%1$s"</string>
+    <string name="action_desc_read_contacts">قراءة قائمة جهات الاتصال</string>
+    <string name="action_desc_change_setting">تغيير إعداد النظام: %1$s</string>
+    <string name="action_desc_create_plan">إضافة خطة: "%1$s" — %2$s</string>
+    <string name="action_desc_show_plans">عرض الخطط: %1$s</string>
+    <string name="action_desc_web_search">البحث في الإنترنت: "%1$s"</string>
+</resources>

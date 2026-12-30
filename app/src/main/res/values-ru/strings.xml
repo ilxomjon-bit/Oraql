@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">Oraql нужно это разрешение для управления устройством. Каждое действие подтверждается отдельно.</string>
+
+    <string name="main_intro">Oraql — ваш независимый помощник. Он не выполняет действия без вашего согласия и не передаёт ваши личные данные.</string>
+    <string name="open_accessibility_settings">Открыть настройки специальных возможностей</string>
+    <string name="choose_language">Выберите язык</string>
+    <string name="view_history">Посмотреть историю</string>
+    <string name="history_title">История действий</string>
+    <string name="history_empty">Пока нет записанных действий.</string>
+    <string name="history_clear">Очистить историю</string>
+    <string name="history_clear_confirm">Вся история действий будет безвозвратно удалена. Это нельзя отменить. Продолжить?</string>
+
+    <string name="consent_open_app">Oraql хочет открыть приложение: %1$s. Разрешить?</string>
+    <string name="consent_send_sms">Oraql хочет отправить SMS. Разрешить?</string>
+    <string name="consent_open_url">Oraql хочет открыть ссылку: %1$s. Разрешить?</string>
+    <string name="consent_send_to_ai">Oraql хочет отправить это сообщение во внешний AI-сервис. Продолжить?</string>
+    <string name="consent_read_contacts">Oraql хочет прочитать список контактов. Разрешить?</string>
+    <string name="consent_change_setting">Oraql хочет изменить системную настройку. Разрешить?</string>
+    <string name="consent_warning_leaves_device">Внимание: это действие отправляет данные за пределы устройства.</string>
+    <string name="consent_warning_high_risk">Внимание: это действие высокого риска.</string>
+    <string name="action_approve">Разрешить</string>
+    <string name="action_deny">Отклонить</string>
+
+    <string name="stt_listen_error">Извините, не удалось распознать речь. Попробуйте ещё раз.</string>
+    <string name="stt_permission_required">Для голосового управления нужно разрешение на микрофон. Откройте приложение и предоставьте его.</string>
+    <string name="speaker_mismatch">Это действие высокого риска, и я не смог подтвердить, что голос принадлежит владельцу устройства, поэтому не буду его выполнять.</string>
+    <string name="accessibility_not_enabled">Для этого должна быть включена служба специальных возможностей.</string>
+    <string name="voice_enroll_title">Регистрация голоса</string>
+    <string name="voice_enroll_instruction">Чтобы подтверждать действия высокого риска только вашим голосом, пожалуйста, говорите несколько секунд.</string>
+    <string name="voice_enroll_start">Начать запись голоса</string>
+    <string name="voice_enroll_in_progress">Слушаю… (около %1$d секунд)</string>
+    <string name="voice_enroll_success">Голос успешно зарегистрирован.</string>
+    <string name="voice_enroll_failed">Не удалось записать голос. Попробуйте снова.</string>
+    <string name="voice_enroll_reset">Удалить голосовой профиль</string>
+    <string name="voice_enrolled_status">✅ Голосовой профиль зарегистрирован</string>
+    <string name="voice_not_enrolled_status">⚠️ Голосовой профиль ещё не создан (действия высокого риска выполняются без проверки голоса)</string>
+
+    <string name="foreground_channel_name">Фоновый режим Oraql</string>
+    <string name="foreground_channel_description">Показывает, что Oraql работает в фоне</string>
+    <string name="foreground_notification_text">Oraql готов — нажмите, чтобы говорить</string>
+    <string name="foreground_action_talk">Говорить</string>
+    <string name="foreground_action_stop">Остановить</string>
+    <string name="service_start">Запустить Oraql в фоне</string>
+    <string name="service_stop">Остановить Oraql</string>
+    <string name="service_push_to_talk">Говорить (push-to-talk)</string>
+    <string name="service_running_status">✅ Oraql работает в фоне</string>
+    <string name="service_not_running_status">⚪ Oraql ещё не запущен</string>
+
+    <string name="wake_word_title">Активация голосом ("Oraql")</string>
+    <string name="wake_word_warning">⚠️ При включении Oraql постоянно слушает через микрофон и отправляет каждый цикл прослушивания в онлайн-сервис распознавания речи Google. Это заметно расходует батарею и требует интернета. Включайте только при реальной необходимости.</string>
+    <string name="wake_word_enable">Включить активацию голосом</string>
+    <string name="wake_word_disable">Выключить активацию голосом</string>
+    <string name="wake_word_enabled_status">✅ Активация голосом включена — скажите "Oraql"</string>
+    <string name="wake_word_disabled_status">⚪ Активация голосом выключена — используйте кнопку микрофона</string>
+
+    <string name="offline_stt_title">Распознавание речи офлайн (без интернета)</string>
+    <string name="offline_stt_not_supported">⚪ Офлайн-модель для "%1$s" пока недоступна (сейчас только английский и русский).</string>
+    <string name="offline_stt_not_downloaded">⚪ Офлайн-модель ещё не загружена (~40 МБ, один раз).</string>
+    <string name="offline_stt_downloaded_off">⚪ Офлайн-модель готова, но не используется (сейчас онлайн-режим).</string>
+    <string name="offline_stt_downloaded_on">✅ Офлайн-режим включён — работает без интернета.</string>
+    <string name="offline_stt_download_button">Загрузить офлайн-модель (~40 МБ)</string>
+    <string name="offline_stt_downloading">Загрузка: %1$d%%</string>
+    <string name="offline_stt_download_failed">Не удалось загрузить модель. Проверьте соединение и попробуйте снова.</string>
+    <string name="offline_stt_download_success">Модель успешно загружена.</string>
+    <string name="offline_stt_enable">Перейти в офлайн-режим</string>
+    <string name="offline_stt_disable">Вернуться в онлайн-режим</string>
+    <string name="offline_stt_delete_model">Удалить модель</string>
+
+    <string name="speaker_model_title">Нейросетевая модель для проверки голоса</string>
+    <string name="speaker_model_explanation">По умолчанию Oraql проверяет голос упрощённым (приблизительным) методом. Для более точной проверки вы можете импортировать свой файл speaker-embedding .tflite.</string>
+    <string name="speaker_model_installed_status">✅ Установлена настоящая нейросетевая модель — используется более точная проверка.</string>
+    <string name="speaker_model_not_installed_status">⚪ Сейчас используется упрощённый (спектральный) метод.</string>
+    <string name="speaker_model_import">Импортировать модель .tflite</string>
+    <string name="speaker_model_import_success">Модель успешно импортирована. Пожалуйста, зарегистрируйте голос заново.</string>
+    <string name="speaker_model_import_failed">Не удалось импортировать модель — возможно, неверный формат файла.</string>
+    <string name="speaker_model_delete">Удалить модель</string>
+    <string name="speaker_model_reenroll_notice">Модель изменилась, поэтому ваш голосовой профиль больше не подходит — зарегистрируйтесь заново.</string>
+    <string name="ai_declined_by_user">Понял, не буду отправлять это в AI.</string>
+    <string name="ai_unreachable">Сейчас не удалось подключиться ни к одному AI-сервису. Попробуйте позже.</string>
+    <string name="ai_no_keys_configured">Пока не введён ни один API-ключ. Пожалуйста, введите ключ Claude или GPT на главном экране приложения.</string>
+    <string name="ai_no_internet">Похоже, нет подключения к интернету. Проверьте соединение и попробуйте снова.</string>
+    <string name="ai_invalid_key">Введённый API-ключ выглядит неверным или устаревшим. Проверьте его и введите заново.</string>
+    <string name="ai_rate_limited">AI-сервис временно получает слишком много запросов. Подождите немного и попробуйте снова.</string>
+
+    <string name="onboarding_language_title">Добро пожаловать!</string>
+    <string name="onboarding_language_explanation">Сначала выберите, на каком языке вы хотите общаться с Oraql.</string>
+    <string name="onboarding_accessibility_title">Управление устройством</string>
+    <string name="onboarding_accessibility_explanation">Oraql нужна служба специальных возможностей, чтобы открывать приложения и нажимать кнопки за вас. Это необязательно — можно включить позже. Перед каждым действием у вас будут спрашивать подтверждение отдельно.</string>
+    <string name="onboarding_microphone_title">Голосовое управление</string>
+    <string name="onboarding_microphone_explanation">Разрешение на микрофон нужно, чтобы вы могли отдавать команды голосом.</string>
+    <string name="onboarding_microphone_grant">Предоставить разрешение на микрофон</string>
+    <string name="onboarding_api_key_title">AI-сервис</string>
+    <string name="onboarding_api_key_explanation">Для умных ответов Oraql нужен API-ключ Claude (с сайта anthropic.com). Вы можете добавить его и позже.</string>
+    <string name="plan_reminder_channel_name">Oraql — напоминания о планах</string>
+    <string name="plan_reminder_title">Напоминание Oraql</string>
+    <string name="plan_created">План сохранён.</string>
+    <string name="plan_invalid_datetime">Извините, не удалось понять дату/время. Скажите точнее.</string>
+    <string name="plans_title">Планы</string>
+    <string name="plans_empty">Пока нет ни одного плана. Скажите Oraql голосом, например: "завтра в 9 встреча, напомни".</string>
+    <string name="plans_delete">Удалить</string>
+    <string name="plans_mark_done">Отметить выполненным</string>
+    <string name="plans_calendar_permission_explanation">Для анализа событий календаря вместе с планами (только чтение, никогда не изменяется) Oraql нужен доступ к календарю. Это необязательно.</string>
+    <string name="plans_grant_calendar_permission">Предоставить доступ к календарю</string>
+    <string name="view_plans">Посмотреть планы</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+
+    <string name="action_desc_open_app">Открыть приложение «%1$s»</string>
+    <string name="action_desc_send_sms">Отправить SMS: «%1$s» → %2$s</string>
+    <string name="action_desc_tap_on_screen">Нажать на экране: %1$s</string>
+    <string name="action_desc_open_url">Открыть веб-страницу: %1$s</string>
+    <string name="action_desc_send_text_to_ai">Отправить текст на сервер ИИ для анализа: «%1$s»</string>
+    <string name="action_desc_read_contacts">Прочитать список контактов</string>
+    <string name="action_desc_change_setting">Изменить системную настройку: %1$s</string>
+    <string name="action_desc_create_plan">Добавить план: «%1$s» — %2$s</string>
+    <string name="action_desc_show_plans">Показать планы: %1$s</string>
+    <string name="action_desc_web_search">Поиск в интернете: «%1$s»</string>
+    <string name="biometric_lock_prompt_subtitle">Подтвердите личность, чтобы продолжить</string>
+
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_finish">Готово</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Oddiy belgi: "O" harfi (Oraql) — doira ichida, minimalistik ko'rinish -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#6FD3FF"
+        android:pathData="M54,24a30,30 0,1 0,0.1 0z
+                           M54,36a18,18 0,1 1,-0.1 0z" />
+</vector>

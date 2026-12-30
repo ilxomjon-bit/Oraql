@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tungi rejim uchun bir xil uslub, faqat status/navigatsiya panel
+         belgilari OCH (chunki fon TO'Q bo'ladi) — ranglar values-night/colors.xml'dan. -->
+    <style name="Theme.Jarvis" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/oraql_accent</item>
+        <item name="colorPrimaryDark">@color/oraql_bg_dark</item>
+        <item name="colorAccent">@color/oraql_accent</item>
+        <item name="colorSecondary">@color/oraql_accent</item>
+        <item name="android:colorBackground">@color/oraql_bg_dark</item>
+        <item name="android:textColorPrimary">@color/oraql_text_primary</item>
+        <item name="android:textColorSecondary">@color/oraql_text_secondary</item>
+        <item name="android:statusBarColor">@color/oraql_bg_dark</item>
+        <item name="android:navigationBarColor">@color/oraql_bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+    </style>
+</resources>

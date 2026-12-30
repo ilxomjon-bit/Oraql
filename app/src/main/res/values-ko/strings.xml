@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">Oraql가 기기를 제어하려면 이 권한이 필요합니다. 모든 작업은 개별적으로 확인됩니다.</string>
+
+    <string name="main_intro">Oraql는 당신의 독립적인 비서입니다. 당신의 동의 없이는 어떤 작업도 수행하지 않으며, 개인 정보를 유출하지 않습니다.</string>
+    <string name="open_accessibility_settings">접근성 설정 열기</string>
+    <string name="choose_language">언어 선택</string>
+    <string name="view_history">기록 보기</string>
+    <string name="history_title">작업 기록</string>
+    <string name="history_empty">아직 기록된 작업이 없습니다.</string>
+    <string name="history_clear">기록 지우기</string>
+    <string name="history_clear_confirm">모든 작업 기록이 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다. 계속하시겠습니까?</string>
+
+    <string name="consent_open_app">Oraql가 앱을 열려고 합니다: %1$s. 허용하시겠습니까?</string>
+    <string name="consent_send_sms">Oraql가 SMS를 보내려고 합니다. 허용하시겠습니까?</string>
+    <string name="consent_open_url">Oraql가 다음 링크를 열려고 합니다: %1$s. 허용하시겠습니까?</string>
+    <string name="consent_send_to_ai">Oraql가 이 메시지를 외부 AI 서비스로 보내려고 합니다. 계속하시겠습니까?</string>
+    <string name="consent_read_contacts">Oraql가 연락처 목록을 읽으려고 합니다. 허용하시겠습니까?</string>
+    <string name="consent_change_setting">Oraql가 시스템 설정을 변경하려고 합니다. 허용하시겠습니까?</string>
+    <string name="consent_warning_leaves_device">주의: 이 작업은 데이터를 기기 밖으로 전송합니다.</string>
+    <string name="consent_warning_high_risk">주의: 이것은 고위험 작업입니다.</string>
+    <string name="action_approve">허용</string>
+    <string name="action_deny">거부</string>
+
+    <string name="stt_listen_error">죄송합니다, 알아듣지 못했습니다. 다시 시도해 주세요.</string>
+    <string name="stt_permission_required">음성 제어를 사용하려면 마이크 권한이 필요합니다. 앱을 열고 권한을 허용해 주세요.</string>
+    <string name="speaker_mismatch">이 작업은 고위험 작업이며, 기기 소유자의 목소리임을 확인할 수 없어 실행하지 않습니다.</string>
+    <string name="accessibility_not_enabled">이 작업을 수행하려면 접근성 서비스가 켜져 있어야 합니다.</string>
+    <string name="voice_enroll_title">음성 등록</string>
+    <string name="voice_enroll_instruction">고위험 작업을 오직 당신의 목소리로만 확인하기 위해, 몇 초간 말씀해 주세요.</string>
+    <string name="voice_enroll_start">음성 녹음 시작</string>
+    <string name="voice_enroll_in_progress">듣는 중… (약 %1$d초)</string>
+    <string name="voice_enroll_success">음성이 성공적으로 등록되었습니다.</string>
+    <string name="voice_enroll_failed">음성을 녹음할 수 없습니다. 다시 시도해 주세요.</string>
+    <string name="voice_enroll_reset">음성 프로필 삭제</string>
+    <string name="voice_enrolled_status">✅ 음성 프로필이 등록되었습니다</string>
+    <string name="voice_not_enrolled_status">⚠️ 음성 프로필이 아직 없습니다 (고위험 작업이 음성 확인 없이 실행됩니다)</string>
+
+    <string name="foreground_channel_name">Oraql 백그라운드 모드</string>
+    <string name="foreground_channel_description">Oraql가 백그라운드에서 실행 중임을 표시합니다</string>
+    <string name="foreground_notification_text">Oraql 준비됨 — 탭하여 듣기 시작</string>
+    <string name="foreground_action_talk">말하기</string>
+    <string name="foreground_action_stop">정지</string>
+    <string name="service_start">Oraql를 백그라운드에서 시작</string>
+    <string name="service_stop">Oraql 정지</string>
+    <string name="service_push_to_talk">눌러서 말하기</string>
+    <string name="service_running_status">✅ Oraql가 백그라운드에서 실행 중입니다</string>
+    <string name="service_not_running_status">⚪ Oraql가 아직 시작되지 않았습니다</string>
+
+    <string name="wake_word_title">웨이크워드 ("Oraql"라고 부르기)</string>
+    <string name="wake_word_warning">⚠️ 활성화하면 Oraql가 마이크를 통해 계속 듣고, 각 청취 주기를 Google의 온라인 음성 인식 서비스로 전송합니다. 이는 배터리를 상당히 소모하며 인터넷 연결이 필요합니다. 정말 필요한 경우에만 켜 주세요.</string>
+    <string name="wake_word_enable">웨이크워드 켜기</string>
+    <string name="wake_word_disable">웨이크워드 끄기</string>
+    <string name="wake_word_enabled_status">✅ 웨이크워드 활성화됨 — "Oraql"라고 불러 주세요</string>
+    <string name="wake_word_disabled_status">⚪ 웨이크워드 꺼짐 — 마이크 버튼을 사용하세요</string>
+
+    <string name="offline_stt_title">오프라인 음성 인식 (인터넷 불필요)</string>
+    <string name="offline_stt_not_supported">⚪ "%1$s" 언어용 오프라인 모델이 아직 없습니다 (현재 영어와 러시아어만 지원).</string>
+    <string name="offline_stt_not_downloaded">⚪ 오프라인 모델이 다운로드되지 않았습니다 (약 40MB, 1회만 필요).</string>
+    <string name="offline_stt_downloaded_off">⚪ 오프라인 모델이 준비되었지만 사용되지 않고 있습니다 (현재 온라인 모드).</string>
+    <string name="offline_stt_downloaded_on">✅ 오프라인 모드 활성화됨 — 인터넷 없이 작동합니다.</string>
+    <string name="offline_stt_download_button">오프라인 모델 다운로드 (약 40MB)</string>
+    <string name="offline_stt_downloading">다운로드 중: %1$d%%</string>
+    <string name="offline_stt_download_failed">모델을 다운로드할 수 없습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.</string>
+    <string name="offline_stt_download_success">모델이 성공적으로 다운로드되었습니다.</string>
+    <string name="offline_stt_enable">오프라인 모드로 전환</string>
+    <string name="offline_stt_disable">온라인 모드로 돌아가기</string>
+    <string name="offline_stt_delete_model">모델 삭제</string>
+
+    <string name="speaker_model_title">음성 확인용 신경망 모델</string>
+    <string name="speaker_model_explanation">기본적으로 Oraql는 단순화된(근사) 방식으로 목소리를 확인합니다. 더 정확한 확인을 위해 직접 준비한 speaker-embedding .tflite 파일을 가져올 수 있습니다.</string>
+    <string name="speaker_model_installed_status">✅ 실제 신경망 모델이 설치되었습니다 — 더 정확한 확인이 사용됩니다.</string>
+    <string name="speaker_model_not_installed_status">⚪ 현재 단순화된(스펙트럼) 방식이 사용되고 있습니다.</string>
+    <string name="speaker_model_import">.tflite 모델 가져오기</string>
+    <string name="speaker_model_import_success">모델을 성공적으로 가져왔습니다. 음성을 다시 등록해 주세요.</string>
+    <string name="speaker_model_import_failed">모델을 가져올 수 없습니다 — 파일 형식이 잘못되었을 수 있습니다.</string>
+    <string name="speaker_model_delete">모델 삭제</string>
+    <string name="speaker_model_reenroll_notice">모델이 변경되어 음성 프로필이 더 이상 일치하지 않습니다 — 다시 등록해 주세요.</string>
+    <string name="ai_declined_by_user">알겠습니다, 이것을 AI로 보내지 않겠습니다.</string>
+    <string name="ai_unreachable">현재 어떤 AI 서비스에도 연결할 수 없습니다. 나중에 다시 시도해 주세요.</string>
+    <string name="ai_no_keys_configured">아직 AI API 키가 입력되지 않았습니다. 앱 홈 화면에서 Claude 또는 GPT 키를 입력해 주세요.</string>
+    <string name="ai_no_internet">인터넷 연결이 없는 것 같습니다. 연결을 확인하고 다시 시도해 주세요.</string>
+    <string name="ai_invalid_key">입력한 API 키가 올바르지 않거나 만료된 것 같습니다. 키를 확인하고 다시 입력해 주세요.</string>
+    <string name="ai_rate_limited">AI 서비스가 일시적으로 너무 많은 요청을 받고 있습니다. 잠시 후 다시 시도해 주세요.</string>
+
+    <string name="onboarding_language_title">환영합니다!</string>
+    <string name="onboarding_language_explanation">먼저, Oraql와 어떤 언어로 대화하시겠습니까?</string>
+    <string name="onboarding_accessibility_title">기기 제어</string>
+    <string name="onboarding_accessibility_explanation">Oraql가 앱을 열고 버튼을 누르려면 접근성 서비스를 켜야 합니다. 이는 선택 사항이며 나중에 켤 수도 있습니다. 각 작업 전에 개별적으로 동의를 요청합니다.</string>
+    <string name="onboarding_microphone_title">음성 제어</string>
+    <string name="onboarding_microphone_explanation">말로 명령을 내리려면 마이크 권한이 필요합니다.</string>
+    <string name="onboarding_microphone_grant">마이크 권한 허용</string>
+    <string name="onboarding_api_key_title">AI 서비스</string>
+    <string name="onboarding_api_key_explanation">Oraql가 똑똑한 답변을 하려면 Claude API 키가 필요합니다 (anthropic.com에서 받음). 나중에 입력할 수도 있습니다.</string>
+    <string name="onboarding_next">다음</string>
+    <string name="onboarding_skip">건너뛰기</string>
+    <string name="onboarding_finish">완료</string>
+    <string name="plan_reminder_channel_name">Oraql — 일정 알림</string>
+    <string name="plan_reminder_title">Oraql 알림</string>
+    <string name="plan_created">일정이 저장되었습니다.</string>
+    <string name="plan_invalid_datetime">죄송합니다, 날짜/시간을 이해하지 못했습니다. 더 명확하게 말씀해 주세요.</string>
+    <string name="plans_title">일정</string>
+    <string name="plans_empty">아직 일정이 없습니다. Oraql에게 음성으로 말해보세요, 예: "내일 9시에 회의가 있어, 알려줘".</string>
+    <string name="plans_delete">삭제</string>
+    <string name="plans_mark_done">완료로 표시</string>
+    <string name="plans_calendar_permission_explanation">일정과 함께 캘린더 이벤트를 분석하려면 Oraql에 캘린더 권한이 필요합니다(읽기 전용, 절대 수정하지 않음). 이는 선택 사항입니다.</string>
+    <string name="plans_grant_calendar_permission">캘린더 권한 부여</string>
+    <string name="view_plans">일정 보기</string>
+    <string name="privacy_policy">개인정보처리방침</string>
+    <string name="biometric_lock_prompt_subtitle">계속하려면 본인 확인을 해주세요</string>
+
+    <string name="action_desc_open_app">"%1$s" 앱 열기</string>
+    <string name="action_desc_send_sms">SMS 보내기: "%1$s" → %2$s</string>
+    <string name="action_desc_tap_on_screen">화면 탭하기: %1$s</string>
+    <string name="action_desc_open_url">웹페이지 열기: %1$s</string>
+    <string name="action_desc_send_text_to_ai">분석을 위해 텍스트를 AI 서버로 전송: "%1$s"</string>
+    <string name="action_desc_read_contacts">연락처 목록 읽기</string>
+    <string name="action_desc_change_setting">시스템 설정 변경: %1$s</string>
+    <string name="action_desc_create_plan">일정 추가: "%1$s" — %2$s</string>
+    <string name="action_desc_show_plans">일정 보기: %1$s</string>
+    <string name="action_desc_web_search">인터넷 검색: "%1$s"</string>
+</resources>

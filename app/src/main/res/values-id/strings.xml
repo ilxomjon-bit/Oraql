@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">Oraql memerlukan izin ini untuk mengontrol perangkat Anda. Setiap tindakan dikonfirmasi secara terpisah.</string>
+
+    <string name="main_intro">Oraql adalah asisten independen Anda. Oraql tidak pernah melakukan tindakan apa pun tanpa persetujuan Anda dan tidak pernah membagikan data pribadi Anda.</string>
+    <string name="open_accessibility_settings">Buka pengaturan aksesibilitas</string>
+    <string name="choose_language">Pilih bahasa</string>
+    <string name="view_history">Lihat riwayat</string>
+    <string name="history_title">Riwayat tindakan</string>
+    <string name="history_empty">Belum ada tindakan yang tercatat.</string>
+    <string name="history_clear">Hapus riwayat</string>
+    <string name="history_clear_confirm">Seluruh riwayat tindakan akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan. Apakah Anda ingin melanjutkan?</string>
+
+    <string name="consent_open_app">Oraql ingin membuka aplikasi: %1$s. Apakah Anda mengizinkan?</string>
+    <string name="consent_send_sms">Oraql ingin mengirim SMS. Apakah Anda mengizinkan?</string>
+    <string name="consent_open_url">Oraql ingin membuka tautan ini: %1$s. Apakah Anda mengizinkan?</string>
+    <string name="consent_send_to_ai">Oraql ingin mengirim pesan ini ke layanan AI eksternal. Lanjutkan?</string>
+    <string name="consent_read_contacts">Oraql ingin membaca daftar kontak Anda. Apakah Anda mengizinkan?</string>
+    <string name="consent_change_setting">Oraql ingin mengubah pengaturan sistem. Apakah Anda mengizinkan?</string>
+    <string name="consent_warning_leaves_device">Perhatian: tindakan ini mengirim data ke luar perangkat.</string>
+    <string name="consent_warning_high_risk">Perhatian: ini adalah tindakan berisiko tinggi.</string>
+    <string name="action_approve">Izinkan</string>
+    <string name="action_deny">Tolak</string>
+
+    <string name="stt_listen_error">Maaf, saya tidak dapat memahami. Silakan coba lagi.</string>
+    <string name="stt_permission_required">Kontrol suara memerlukan izin mikrofon. Buka aplikasi dan berikan izin.</string>
+    <string name="speaker_mismatch">Tindakan ini berisiko tinggi dan saya tidak dapat memastikan bahwa ini adalah suara pemilik perangkat, jadi saya tidak akan melakukannya.</string>
+    <string name="accessibility_not_enabled">Untuk melakukan tindakan ini, layanan aksesibilitas harus diaktifkan.</string>
+    <string name="voice_enroll_title">Pendaftaran suara</string>
+    <string name="voice_enroll_instruction">Untuk mengonfirmasi tindakan berisiko tinggi hanya dengan suara Anda, silakan bicara selama beberapa detik.</string>
+    <string name="voice_enroll_start">Mulai merekam suara</string>
+    <string name="voice_enroll_in_progress">Mendengarkan… (sekitar %1$d detik)</string>
+    <string name="voice_enroll_success">Suara berhasil didaftarkan.</string>
+    <string name="voice_enroll_failed">Suara tidak dapat direkam. Silakan coba lagi.</string>
+    <string name="voice_enroll_reset">Hapus profil suara</string>
+    <string name="voice_enrolled_status">✅ Profil suara terdaftar</string>
+    <string name="voice_not_enrolled_status">⚠️ Belum ada profil suara (tindakan berisiko tinggi akan dijalankan tanpa verifikasi suara)</string>
+
+    <string name="foreground_channel_name">Mode latar belakang Oraql</string>
+    <string name="foreground_channel_description">Menunjukkan bahwa Oraql sedang berjalan di latar belakang</string>
+    <string name="foreground_notification_text">Oraql siap — ketuk untuk mulai mendengarkan</string>
+    <string name="foreground_action_talk">Bicara</string>
+    <string name="foreground_action_stop">Berhenti</string>
+    <string name="service_start">Mulai Oraql di latar belakang</string>
+    <string name="service_stop">Hentikan Oraql</string>
+    <string name="service_push_to_talk">Tekan dan tahan untuk bicara</string>
+    <string name="service_running_status">✅ Oraql sedang berjalan di latar belakang</string>
+    <string name="service_not_running_status">⚪ Oraql belum dimulai</string>
+
+    <string name="wake_word_title">Kata bangun (memanggil "Oraql")</string>
+    <string name="wake_word_warning">⚠️ Jika diaktifkan, Oraql akan terus mendengarkan melalui mikrofon dan mengirim setiap siklus mendengarkan ke layanan pengenalan suara online Google. Ini menghabiskan baterai secara signifikan dan memerlukan koneksi internet. Aktifkan hanya jika benar-benar diperlukan.</string>
+    <string name="wake_word_enable">Aktifkan kata bangun</string>
+    <string name="wake_word_disable">Nonaktifkan kata bangun</string>
+    <string name="wake_word_enabled_status">✅ Kata bangun aktif — katakan "Oraql"</string>
+    <string name="wake_word_disabled_status">⚪ Kata bangun nonaktif — gunakan tombol mikrofon</string>
+
+    <string name="offline_stt_title">Pengenalan suara offline (tanpa internet)</string>
+    <string name="offline_stt_not_supported">⚪ Belum ada model offline untuk bahasa "%1$s" (saat ini hanya bahasa Inggris dan Rusia).</string>
+    <string name="offline_stt_not_downloaded">⚪ Model offline belum diunduh (sekitar 40 MB, hanya sekali).</string>
+    <string name="offline_stt_downloaded_off">⚪ Model offline sudah siap tetapi tidak digunakan (saat ini mode online).</string>
+    <string name="offline_stt_downloaded_on">✅ Mode offline aktif — berfungsi tanpa internet.</string>
+    <string name="offline_stt_download_button">Unduh model offline (sekitar 40 MB)</string>
+    <string name="offline_stt_downloading">Mengunduh: %1$d%%</string>
+    <string name="offline_stt_download_failed">Model tidak dapat diunduh. Periksa koneksi internet Anda dan coba lagi.</string>
+    <string name="offline_stt_download_success">Model berhasil diunduh.</string>
+    <string name="offline_stt_enable">Beralih ke mode offline</string>
+    <string name="offline_stt_disable">Kembali ke mode online</string>
+    <string name="offline_stt_delete_model">Hapus model</string>
+
+    <string name="speaker_model_title">Model jaringan saraf untuk verifikasi suara</string>
+    <string name="speaker_model_explanation">Secara default, Oraql memverifikasi suara dengan metode yang disederhanakan (perkiraan). Untuk verifikasi yang lebih akurat, Anda dapat mengimpor file .tflite speaker-embedding Anda sendiri.</string>
+    <string name="speaker_model_installed_status">✅ Model jaringan saraf nyata telah terpasang — verifikasi yang lebih akurat sedang digunakan.</string>
+    <string name="speaker_model_not_installed_status">⚪ Saat ini menggunakan metode yang disederhanakan (spektral).</string>
+    <string name="speaker_model_import">Impor model .tflite</string>
+    <string name="speaker_model_import_success">Model berhasil diimpor. Silakan daftarkan ulang suara Anda.</string>
+    <string name="speaker_model_import_failed">Model tidak dapat diimpor — format file mungkin salah.</string>
+    <string name="speaker_model_delete">Hapus model</string>
+    <string name="speaker_model_reenroll_notice">Karena model telah berubah, profil suara sebelumnya tidak lagi cocok — silakan daftar ulang.</string>
+    <string name="ai_declined_by_user">Baik, saya tidak akan mengirim ini ke AI.</string>
+    <string name="ai_unreachable">Saat ini tidak dapat terhubung ke layanan AI mana pun. Coba lagi nanti.</string>
+    <string name="ai_no_keys_configured">Belum ada kunci API AI yang dimasukkan. Silakan masukkan kunci Claude atau GPT di layar utama aplikasi.</string>
+    <string name="ai_no_internet">Sepertinya tidak ada koneksi internet. Periksa koneksi dan coba lagi.</string>
+    <string name="ai_invalid_key">Kunci API yang dimasukkan tampaknya salah atau kedaluwarsa. Silakan periksa dan masukkan kembali.</string>
+    <string name="ai_rate_limited">Layanan AI saat ini menerima terlalu banyak permintaan. Tunggu sebentar dan coba lagi.</string>
+
+    <string name="onboarding_language_title">Selamat datang!</string>
+    <string name="onboarding_language_explanation">Pertama, dalam bahasa apa Anda ingin berbicara dengan Oraql?</string>
+    <string name="onboarding_accessibility_title">Kontrol perangkat</string>
+    <string name="onboarding_accessibility_explanation">Oraql memerlukan layanan aksesibilitas yang aktif untuk membuka aplikasi dan menekan tombol. Ini opsional — Anda juga dapat mengaktifkannya nanti. Persetujuan Anda akan diminta secara terpisah sebelum setiap tindakan.</string>
+    <string name="onboarding_microphone_title">Kontrol suara</string>
+    <string name="onboarding_microphone_explanation">Izin mikrofon diperlukan untuk memberikan perintah suara.</string>
+    <string name="onboarding_microphone_grant">Berikan izin mikrofon</string>
+    <string name="onboarding_api_key_title">Layanan AI</string>
+    <string name="onboarding_api_key_explanation">Oraql memerlukan kunci API Claude (diperoleh dari anthropic.com) untuk memberikan jawaban cerdas. Anda juga dapat memasukkannya nanti.</string>
+    <string name="onboarding_next">Berikutnya</string>
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_finish">Selesai</string>
+
+    <string name="plan_reminder_channel_name">Oraql — pengingat rencana</string>
+    <string name="plan_reminder_title">Pengingat Oraql</string>
+    <string name="plan_created">Rencana disimpan.</string>
+    <string name="plan_invalid_datetime">Maaf, saya tidak dapat memahami tanggal/waktu. Silakan katakan dengan lebih jelas.</string>
+    <string name="plans_title">Rencana</string>
+    <string name="plans_empty">Belum ada rencana. Beritahu Oraql dengan suara, misalnya: "besok saya ada rapat jam 9, ingatkan saya".</string>
+    <string name="plans_delete">Hapus</string>
+    <string name="plans_mark_done">Tandai selesai</string>
+    <string name="plans_calendar_permission_explanation">Untuk menganalisis acara kalender bersama rencana (hanya membaca, tidak pernah mengubah), Oraql memerlukan izin kalender. Ini opsional.</string>
+    <string name="plans_grant_calendar_permission">Berikan izin kalender</string>
+    <string name="view_plans">Lihat rencana</string>
+    <string name="privacy_policy">Kebijakan Privasi</string>
+    <string name="biometric_lock_prompt_subtitle">Konfirmasi identitas Anda untuk melanjutkan</string>
+
+    <string name="action_desc_open_app">Buka aplikasi "%1$s"</string>
+    <string name="action_desc_send_sms">Kirim SMS: "%1$s" → %2$s</string>
+    <string name="action_desc_tap_on_screen">Ketuk layar: %1$s</string>
+    <string name="action_desc_open_url">Buka halaman web: %1$s</string>
+    <string name="action_desc_send_text_to_ai">Kirim teks ke server AI untuk dianalisis: "%1$s"</string>
+    <string name="action_desc_read_contacts">Baca daftar kontak</string>
+    <string name="action_desc_change_setting">Ubah pengaturan sistem: %1$s</string>
+    <string name="action_desc_create_plan">Tambah rencana: "%1$s" — %2$s</string>
+    <string name="action_desc_show_plans">Tampilkan rencana: %1$s</string>
+    <string name="action_desc_web_search">Cari di internet: "%1$s"</string>
+</resources>

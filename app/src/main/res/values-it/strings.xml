@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">Oraql ha bisogno di questo permesso per controllare il tuo dispositivo. Ogni azione viene confermata separatamente.</string>
+
+    <string name="main_intro">Oraql è il tuo assistente indipendente. Non esegue mai alcuna azione senza il tuo consenso e non condivide mai i tuoi dati personali.</string>
+    <string name="open_accessibility_settings">Apri impostazioni di accessibilità</string>
+    <string name="choose_language">Scegli la lingua</string>
+    <string name="view_history">Visualizza cronologia</string>
+    <string name="history_title">Cronologia delle azioni</string>
+    <string name="history_empty">Nessuna azione è ancora stata registrata.</string>
+    <string name="history_clear">Cancella cronologia</string>
+    <string name="history_clear_confirm">Tutta la cronologia delle azioni verrà eliminata definitivamente. Questa azione non può essere annullata. Vuoi continuare?</string>
+
+    <string name="consent_open_app">Oraql vuole aprire l\'app: %1$s. Lo consenti?</string>
+    <string name="consent_send_sms">Oraql vuole inviare un SMS. Lo consenti?</string>
+    <string name="consent_open_url">Oraql vuole aprire questo link: %1$s. Lo consenti?</string>
+    <string name="consent_send_to_ai">Oraql vuole inviare questo messaggio a un servizio AI esterno. Continuare?</string>
+    <string name="consent_read_contacts">Oraql vuole leggere la tua lista contatti. Lo consenti?</string>
+    <string name="consent_change_setting">Oraql vuole modificare un\'impostazione di sistema. Lo consenti?</string>
+    <string name="consent_warning_leaves_device">Attenzione: questa azione invia dati al di fuori del dispositivo.</string>
+    <string name="consent_warning_high_risk">Attenzione: questa è un\'azione ad alto rischio.</string>
+    <string name="action_approve">Consenti</string>
+    <string name="action_deny">Rifiuta</string>
+
+    <string name="stt_listen_error">Mi dispiace, non ho capito. Riprova.</string>
+    <string name="stt_permission_required">Il controllo vocale richiede il permesso del microfono. Apri l\'app e concedi il permesso.</string>
+    <string name="speaker_mismatch">Questa azione è ad alto rischio e non sono riuscito a confermare che sia la voce del proprietario del dispositivo, quindi non la eseguirò.</string>
+    <string name="accessibility_not_enabled">Per eseguire questa azione, il servizio di accessibilità deve essere attivato.</string>
+    <string name="voice_enroll_title">Registrazione vocale</string>
+    <string name="voice_enroll_instruction">Per confermare le azioni ad alto rischio solo con la tua voce, parla per alcuni secondi.</string>
+    <string name="voice_enroll_start">Inizia la registrazione vocale</string>
+    <string name="voice_enroll_in_progress">In ascolto… (circa %1$d secondi)</string>
+    <string name="voice_enroll_success">Voce registrata con successo.</string>
+    <string name="voice_enroll_failed">Impossibile registrare la voce. Riprova.</string>
+    <string name="voice_enroll_reset">Elimina profilo vocale</string>
+    <string name="voice_enrolled_status">✅ Il profilo vocale è registrato</string>
+    <string name="voice_not_enrolled_status">⚠️ Nessun profilo vocale ancora presente (le azioni ad alto rischio verranno eseguite senza verifica vocale)</string>
+
+    <string name="foreground_channel_name">Modalità background di Oraql</string>
+    <string name="foreground_channel_description">Indica che Oraql è in esecuzione in background</string>
+    <string name="foreground_notification_text">Oraql è pronto — tocca per ascoltare</string>
+    <string name="foreground_action_talk">Parla</string>
+    <string name="foreground_action_stop">Ferma</string>
+    <string name="service_start">Avvia Oraql in background</string>
+    <string name="service_stop">Ferma Oraql</string>
+    <string name="service_push_to_talk">Tieni premuto per parlare</string>
+    <string name="service_running_status">✅ Oraql è in esecuzione in background</string>
+    <string name="service_not_running_status">⚪ Oraql non è ancora stato avviato</string>
+
+    <string name="wake_word_title">Parola di attivazione (chiamare "Oraql")</string>
+    <string name="wake_word_warning">⚠️ Se attivato, Oraql ascolterà continuamente tramite il microfono e invierà ogni ciclo di ascolto al servizio di riconoscimento vocale online di Google. Questo consuma notevolmente la batteria e richiede una connessione internet. Attivalo solo se davvero necessario.</string>
+    <string name="wake_word_enable">Attiva parola di attivazione</string>
+    <string name="wake_word_disable">Disattiva parola di attivazione</string>
+    <string name="wake_word_enabled_status">✅ Parola di attivazione attiva — di\' "Oraql"</string>
+    <string name="wake_word_disabled_status">⚪ Parola di attivazione disattivata — usa il pulsante del microfono</string>
+
+    <string name="offline_stt_title">Riconoscimento vocale offline (senza internet)</string>
+    <string name="offline_stt_not_supported">⚪ Non esiste ancora un modello offline per la lingua "%1$s" (al momento solo inglese e russo).</string>
+    <string name="offline_stt_not_downloaded">⚪ Il modello offline non è stato scaricato (circa 40 MB, solo una volta).</string>
+    <string name="offline_stt_downloaded_off">⚪ Il modello offline è pronto ma non viene utilizzato (modalità online attuale).</string>
+    <string name="offline_stt_downloaded_on">✅ Modalità offline attivata — funziona senza internet.</string>
+    <string name="offline_stt_download_button">Scarica modello offline (circa 40 MB)</string>
+    <string name="offline_stt_downloading">Download in corso: %1$d%%</string>
+    <string name="offline_stt_download_failed">Impossibile scaricare il modello. Controlla la connessione internet e riprova.</string>
+    <string name="offline_stt_download_success">Modello scaricato con successo.</string>
+    <string name="offline_stt_enable">Passa alla modalità offline</string>
+    <string name="offline_stt_disable">Torna alla modalità online</string>
+    <string name="offline_stt_delete_model">Elimina modello</string>
+
+    <string name="speaker_model_title">Modello di rete neurale per la verifica vocale</string>
+    <string name="speaker_model_explanation">Per impostazione predefinita, Oraql verifica la voce con un metodo semplificato (approssimativo). Per una verifica più precisa, puoi importare il tuo file .tflite di speaker-embedding.</string>
+    <string name="speaker_model_installed_status">✅ È installato un vero modello di rete neurale — viene utilizzata una verifica più precisa.</string>
+    <string name="speaker_model_not_installed_status">⚪ Attualmente viene utilizzato il metodo semplificato (spettrale).</string>
+    <string name="speaker_model_import">Importa modello .tflite</string>
+    <string name="speaker_model_import_success">Modello importato con successo. Registra di nuovo la tua voce.</string>
+    <string name="speaker_model_import_failed">Impossibile importare il modello — il file potrebbe avere un formato errato.</string>
+    <string name="speaker_model_delete">Elimina modello</string>
+    <string name="speaker_model_reenroll_notice">Poiché il modello è cambiato, il profilo vocale precedente non corrisponde più — registrati di nuovo.</string>
+    <string name="ai_declined_by_user">Capito, non invierò questo all\'IA.</string>
+    <string name="ai_unreachable">Al momento non è possibile connettersi a nessun servizio AI. Riprova più tardi.</string>
+    <string name="ai_no_keys_configured">Non è ancora stata inserita nessuna chiave API AI. Inserisci una chiave Claude o GPT nella schermata principale dell\'app.</string>
+    <string name="ai_no_internet">Sembra non esserci connessione internet. Controlla la connessione e riprova.</string>
+    <string name="ai_invalid_key">La chiave API inserita sembra errata o scaduta. Controllala e reinseriscila.</string>
+    <string name="ai_rate_limited">Il servizio AI sta ricevendo temporaneamente troppe richieste. Attendi un momento e riprova.</string>
+
+    <string name="onboarding_language_title">Benvenuto!</string>
+    <string name="onboarding_language_explanation">Prima di tutto, in quale lingua vuoi parlare con Oraql?</string>
+    <string name="onboarding_accessibility_title">Controllo del dispositivo</string>
+    <string name="onboarding_accessibility_explanation">Oraql ha bisogno che il servizio di accessibilità sia attivato per aprire app e premere pulsanti. Questo è facoltativo — puoi attivarlo anche più tardi. Il tuo consenso verrà richiesto separatamente prima di ogni azione.</string>
+    <string name="onboarding_microphone_title">Controllo vocale</string>
+    <string name="onboarding_microphone_explanation">È necessario il permesso del microfono per dare comandi vocali.</string>
+    <string name="onboarding_microphone_grant">Concedi permesso microfono</string>
+    <string name="onboarding_api_key_title">Servizio AI</string>
+    <string name="onboarding_api_key_explanation">Oraql ha bisogno di una chiave API Claude (ottenuta su anthropic.com) per dare risposte intelligenti. Puoi anche inserirla più tardi.</string>
+    <string name="onboarding_next">Avanti</string>
+    <string name="onboarding_skip">Salta</string>
+    <string name="onboarding_finish">Fatto</string>
+
+    <string name="plan_reminder_channel_name">Oraql — promemoria dei piani</string>
+    <string name="plan_reminder_title">Promemoria di Oraql</string>
+    <string name="plan_created">Piano salvato.</string>
+    <string name="plan_invalid_datetime">Mi dispiace, non ho capito la data/ora. Per favore, dillo più chiaramente.</string>
+    <string name="plans_title">Piani</string>
+    <string name="plans_empty">Nessun piano ancora. Dillo a Oraql a voce, ad esempio: "domani ho una riunione alle 9, ricordamelo".</string>
+    <string name="plans_delete">Elimina</string>
+    <string name="plans_mark_done">Segna come completato</string>
+    <string name="plans_calendar_permission_explanation">Per analizzare gli eventi del calendario insieme ai piani (solo lettura, mai modificato), Oraql ha bisogno del permesso del calendario. Questo è facoltativo.</string>
+    <string name="plans_grant_calendar_permission">Concedi permesso calendario</string>
+    <string name="view_plans">Visualizza piani</string>
+    <string name="privacy_policy">Informativa sulla Privacy</string>
+    <string name="biometric_lock_prompt_subtitle">Conferma la tua identità per continuare</string>
+
+    <string name="action_desc_open_app">Aprire l\'app "%1$s"</string>
+    <string name="action_desc_send_sms">Inviare SMS: "%1$s" → %2$s</string>
+    <string name="action_desc_tap_on_screen">Toccare lo schermo: %1$s</string>
+    <string name="action_desc_open_url">Aprire la pagina web: %1$s</string>
+    <string name="action_desc_send_text_to_ai">Inviare il testo al server IA per l\'analisi: "%1$s"</string>
+    <string name="action_desc_read_contacts">Leggere l\'elenco contatti</string>
+    <string name="action_desc_change_setting">Modificare l\'impostazione di sistema: %1$s</string>
+    <string name="action_desc_create_plan">Aggiungere piano: "%1$s" — %2$s</string>
+    <string name="action_desc_show_plans">Mostrare i piani: %1$s</string>
+    <string name="action_desc_web_search">Cercare su internet: "%1$s"</string>
+</resources>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">Oraqlga qurilmani boshqarish uchun shu ruxsat kerak. Har bir amal alohida tasdiqlanadi.</string>
+
+    <string name="main_intro">Oraql — sizning mustaqil yordamchingiz. U hech qanday amalni sizning roziligingizsiz bajarmaydi va shaxsiy maʼlumotlaringizni tarqatmaydi.</string>
+    <string name="open_accessibility_settings">Accessibility sozlamalarini ochish</string>
+    <string name="choose_language">Tilni tanlang</string>
+    <string name="view_history">Tarixni ko\'rish</string>
+    <string name="history_title">Amallar tarixi</string>
+    <string name="history_empty">Hali hech qanday amal qayd etilmagan.</string>
+    <string name="history_clear">Tarixni tozalash</string>
+    <string name="history_clear_confirm">Barcha amallar tarixi butunlay o\'chiriladi. Bu amalni qaytarib bo\'lmaydi. Davom etasizmi?</string>
+
+    <string name="consent_open_app">Oraql quyidagi ilovani ochmoqchi: %1$s. Ruxsat berasizmi?</string>
+    <string name="consent_send_sms">Oraql SMS yubormoqchi. Ruxsat berasizmi?</string>
+    <string name="consent_open_url">Oraql quyidagi havolani ochmoqchi: %1$s. Ruxsat berasizmi?</string>
+    <string name="consent_send_to_ai">Oraql bu xabarni tashqi AI xizmatiga yubormoqchi. Davom etasizmi?</string>
+    <string name="consent_read_contacts">Oraql kontaktlar roʻyxatini oʻqimoqchi. Ruxsat berasizmi?</string>
+    <string name="consent_change_setting">Oraql tizim sozlamasini oʻzgartirmoqchi. Ruxsat berasizmi?</string>
+    <string name="consent_warning_leaves_device">Diqqat: bu amal maʼlumotni qurilmadan tashqariga yuboradi.</string>
+    <string name="consent_warning_high_risk">Diqqat: bu yuqori xavfli amal.</string>
+    <string name="action_approve">Ruxsat berish</string>
+    <string name="action_deny">Rad etish</string>
+
+    <string name="stt_listen_error">Kechirasiz, eshitolmadim. Qayta urinib ko\'ring.</string>
+    <string name="stt_permission_required">Ovozli boshqaruv uchun mikrofon ruxsati kerak. Ilovani oching va ruxsat bering.</string>
+    <string name="speaker_mismatch">Bu amal yuqori xavfli va ovozingiz qurilma egasiniki ekanini tasdiqlay olmadim, shuning uchun bajarmayman.</string>
+    <string name="accessibility_not_enabled">Buni bajarish uchun Accessibility xizmati yoqilgan bo\'lishi kerak.</string>
+    <string name="voice_enroll_title">Ovozni ro\'yxatdan o\'tkazish</string>
+    <string name="voice_enroll_instruction">Yuqori xavfli amallarni faqat sizning ovozingiz bilan tasdiqlash uchun, bir necha soniya gapiring.</string>
+    <string name="voice_enroll_start">Ovozni yozishni boshlash</string>
+    <string name="voice_enroll_in_progress">Eshityapman… (taxminan %1$d soniya)</string>
+    <string name="voice_enroll_success">Ovoz muvaffaqiyatli ro\'yxatdan o\'tkazildi.</string>
+    <string name="voice_enroll_failed">Ovozni yozib bo\'lmadi. Qayta urining.</string>
+    <string name="voice_enroll_reset">Ovoz profilini o\'chirish</string>
+    <string name="voice_enrolled_status">✅ Ovoz profili ro\'yxatdan o\'tgan</string>
+    <string name="voice_not_enrolled_status">⚠️ Ovoz profili hali yo\'q (yuqori xavfli amallar ovoz tekshiruvisiz bajariladi)</string>
+
+    <string name="foreground_channel_name">Oraql fon rejimi</string>
+    <string name="foreground_channel_description">Oraql fonda ishlab turganini bildiradi</string>
+    <string name="foreground_notification_text">Oraql tayyor — tinglash uchun bosing</string>
+    <string name="foreground_action_talk">Gapirish</string>
+    <string name="foreground_action_stop">To\'xtatish</string>
+    <string name="service_start">Oraqlni fonda ishga tushirish</string>
+    <string name="service_stop">Oraqlni to\'xtatish</string>
+    <string name="service_push_to_talk">Gapirish (push-to-talk)</string>
+    <string name="service_running_status">✅ Oraql fonda ishlamoqda</string>
+    <string name="service_not_running_status">⚪ Oraql hozircha ishga tushirilmagan</string>
+
+    <string name="wake_word_title">Wake-word ("Oraql" deb chaqirish)</string>
+    <string name="wake_word_warning">⚠️ Yoqilsa, Oraql doimiy ravishda mikrofonni tinglaydi va har bir tinglash siklini Google\'ning onlayn nutq-tanish xizmatiga yuboradi. Bu batareyani sezilarli sarflaydi va internetni talab qiladi. Faqat chindan kerak bo\'lsa yoqing.</string>
+    <string name="wake_word_enable">Wake-word\'ni yoqish</string>
+    <string name="wake_word_disable">Wake-word\'ni o\'chirish</string>
+    <string name="wake_word_enabled_status">✅ Wake-word yoqilgan — "Oraql" deb chaqiring</string>
+    <string name="wake_word_disabled_status">⚪ Wake-word o\'chiq — mikrofon tugmasidan foydalaning</string>
+
+    <string name="offline_stt_title">Offline nutq tanish (internetsiz)</string>
+    <string name="offline_stt_not_supported">⚪ "%1$s" tili uchun offline model hali mavjud emas (hozircha faqat inglizcha va ruscha).</string>
+    <string name="offline_stt_not_downloaded">⚪ Offline model yuklab olinmagan (~40 MB, bir martalik).</string>
+    <string name="offline_stt_downloaded_off">⚪ Offline model tayyor, lekin ishlatilmayapti (hozir onlayn rejim).</string>
+    <string name="offline_stt_downloaded_on">✅ Offline rejim yoqilgan — internetsiz ishlaydi.</string>
+    <string name="offline_stt_download_button">Offline modelni yuklab olish (~40 MB)</string>
+    <string name="offline_stt_downloading">Yuklanmoqda: %1$d%%</string>
+    <string name="offline_stt_download_failed">Modelni yuklab bo\'lmadi. Internet aloqasini tekshiring va qayta urining.</string>
+    <string name="offline_stt_download_success">Model muvaffaqiyatli yuklandi.</string>
+    <string name="offline_stt_enable">Offline rejimga o\'tish</string>
+    <string name="offline_stt_disable">Onlayn rejimga qaytish</string>
+    <string name="offline_stt_delete_model">Modelni o\'chirish</string>
+
+    <string name="speaker_model_title">Ovoz tekshiruvi uchun neyron model</string>
+    <string name="speaker_model_explanation">Standart holatda Oraql soddalashtirilgan (taxminiy) usul bilan ovozni tekshiradi. Aniqroq tekshiruv uchun o\'zingiz tayyorlagan speaker-embedding .tflite faylini import qilishingiz mumkin.</string>
+    <string name="speaker_model_installed_status">✅ Haqiqiy neyron model o\'rnatilgan — aniqroq tekshiruv ishlatilmoqda.</string>
+    <string name="speaker_model_not_installed_status">⚪ Hozircha soddalashtirilgan (spektral) usul ishlatilmoqda.</string>
+    <string name="speaker_model_import">.tflite modelni import qilish</string>
+    <string name="speaker_model_import_success">Model muvaffaqiyatli import qilindi. Ovozni qayta ro\'yxatdan o\'tkazing.</string>
+    <string name="speaker_model_import_failed">Modelni import qilib bo\'lmadi — fayl noto\'g\'ri formatda bo\'lishi mumkin.</string>
+    <string name="speaker_model_delete">Modelni o\'chirish</string>
+    <string name="speaker_model_reenroll_notice">Model o\'zgargani uchun ovoz profili endi mos kelmaydi — qayta ro\'yxatdan o\'ting.</string>
+    <string name="ai_declined_by_user">Tushundim, buni AI\'ga yubormayman.</string>
+    <string name="ai_unreachable">Hozir hech bir AI xizmatiga ulana olmadim. Keyinroq urinib ko\'ring.</string>
+    <string name="ai_no_keys_configured">Hali birorta ham AI API kaliti kiritilmagan. Iltimos, ilovaning bosh ekranida Claude yoki GPT kalitini kiriting.</string>
+    <string name="ai_no_internet">Internet aloqasi yo\'qday tuyuladi. Ulanishni tekshirib, qayta urinib ko\'ring.</string>
+    <string name="ai_invalid_key">Kiritilgan API kalit noto\'g\'ri yoki eskirgan ko\'rinadi. Iltimos, kalitni tekshirib qayta kiriting.</string>
+    <string name="ai_rate_limited">AI xizmati vaqtincha ko\'p so\'rov qabul qilmoqda. Bir oz kutib, qayta urinib ko\'ring.</string>
+
+    <string name="onboarding_language_title">Xush kelibsiz!</string>
+    <string name="onboarding_language_explanation">Avval, Oraql bilan qaysi tilda gaplashishni xohlaysiz?</string>
+    <string name="onboarding_accessibility_title">Qurilmani boshqarish</string>
+    <string name="onboarding_accessibility_explanation">Oraql ilovalarni ochishi, tugmalarni bosishi uchun Accessibility xizmatini yoqish kerak. Bu ixtiyoriy — keyinroq ham yoqishingiz mumkin. Har bir amal oldidan sizdan alohida ruxsat so\'raladi.</string>
+    <string name="onboarding_microphone_title">Ovozli boshqaruv</string>
+    <string name="onboarding_microphone_explanation">Gapirib buyruq berish uchun mikrofon ruxsati kerak.</string>
+    <string name="onboarding_microphone_grant">Mikrofon ruxsatini berish</string>
+    <string name="onboarding_api_key_title">AI xizmati</string>
+    <string name="onboarding_api_key_explanation">Oraqlning aqlli javoblar berishi uchun Claude API kaliti kerak (anthropic.com saytidan olinadi). Buni keyinroq ham kiritishingiz mumkin.</string>
+    <string name="plan_reminder_channel_name">Oraql — reja eslatmalari</string>
+    <string name="plan_reminder_title">Oraql eslatmasi</string>
+    <string name="plan_created">Reja saqlandi.</string>
+    <string name="plan_invalid_datetime">Kechirasiz, sana/vaqtni to\'g\'ri tushunolmadim. Aniqroq ayting.</string>
+    <string name="plans_title">Rejalar</string>
+    <string name="plans_empty">Hali birorta reja yo\'q. Oraqlga ovoz orqali ayting, masalan: "ertaga soat 9da uchrashuv bor, eslatib tur".</string>
+    <string name="plans_delete">O\'chirish</string>
+    <string name="plans_mark_done">Bajarildi deb belgilash</string>
+    <string name="plans_calendar_permission_explanation">Oraql taqvimdagi voqealarni (faqat o\'qish, hech qachon o\'zgartirmaydi) rejalar bilan birga tahlil qilishi uchun taqvim ruxsati kerak. Bu ixtiyoriy.</string>
+    <string name="plans_grant_calendar_permission">Taqvim ruxsatini berish</string>
+    <string name="view_plans">Rejalarni ko\'rish</string>
+    <string name="privacy_policy">Maxfiylik siyosati</string>
+    <string name="biometric_lock_prompt_subtitle">Davom etish uchun o\'zingizni tasdiqlang</string>
+
+    <string name="action_desc_open_app">\"%1$s\" ilovasini ochish</string>
+    <string name="action_desc_send_sms">SMS yuborish: \"%1$s\" → %2$s</string>
+    <string name="action_desc_tap_on_screen">Ekranda bosish: %1$s</string>
+    <string name="action_desc_open_url">Veb-sahifani ochish: %1$s</string>
+    <string name="action_desc_send_text_to_ai">Matnni tahlil uchun AI serveriga yuborish: \"%1$s\"</string>
+    <string name="action_desc_read_contacts">Kontaktlar ro\'yxatini o\'qish</string>
+    <string name="action_desc_change_setting">Tizim sozlamasini o\'zgartirish: %1$s</string>
+    <string name="action_desc_create_plan">Reja qo\'shish: \"%1$s\" — %2$s</string>
+    <string name="action_desc_show_plans">Rejalarni ko\'rsatish: %1$s</string>
+    <string name="action_desc_web_search">Internetdan qidirish: \"%1$s\"</string>
+
+    <string name="onboarding_next">Keyingisi</string>
+    <string name="onboarding_skip">O\'tkazib yuborish</string>
+    <string name="onboarding_finish">Tayyor</string>
+</resources>

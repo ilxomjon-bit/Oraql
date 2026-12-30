@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oraql</string>
+    <string name="accessibility_service_description">Oraql needs this permission to control your device. Every action is confirmed separately.</string>
+
+    <string name="main_intro">Oraql is your independent assistant. It never performs an action without your consent and never shares your personal data.</string>
+    <string name="open_accessibility_settings">Open accessibility settings</string>
+    <string name="choose_language">Choose language</string>
+    <string name="view_history">View history</string>
+    <string name="history_title">Action history</string>
+    <string name="history_empty">No actions recorded yet.</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_clear_confirm">The entire action history will be permanently deleted. This cannot be undone. Continue?</string>
+
+    <string name="consent_open_app">Oraql wants to open the app: %1$s. Allow it?</string>
+    <string name="consent_send_sms">Oraql wants to send an SMS. Allow it?</string>
+    <string name="consent_open_url">Oraql wants to open this link: %1$s. Allow it?</string>
+    <string name="consent_send_to_ai">Oraql wants to send this message to an external AI service. Continue?</string>
+    <string name="consent_read_contacts">Oraql wants to read your contact list. Allow it?</string>
+    <string name="consent_change_setting">Oraql wants to change a system setting. Allow it?</string>
+    <string name="consent_warning_leaves_device">Warning: this action sends data off your device.</string>
+    <string name="consent_warning_high_risk">Warning: this is a high-risk action.</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_deny">Deny</string>
+
+    <string name="stt_listen_error">Sorry, I couldn\'t hear that. Please try again.</string>
+    <string name="stt_permission_required">Voice control needs microphone permission. Open the app and grant it.</string>
+    <string name="speaker_mismatch">This action is high-risk and I couldn\'t confirm the voice belongs to the device owner, so I won\'t perform it.</string>
+    <string name="accessibility_not_enabled">The accessibility service must be enabled to do this.</string>
+    <string name="voice_enroll_title">Voice enrollment</string>
+    <string name="voice_enroll_instruction">To confirm high-risk actions with your voice only, please speak for a few seconds.</string>
+    <string name="voice_enroll_start">Start voice recording</string>
+    <string name="voice_enroll_in_progress">Listening… (about %1$d seconds)</string>
+    <string name="voice_enroll_success">Voice enrolled successfully.</string>
+    <string name="voice_enroll_failed">Could not record your voice. Please try again.</string>
+    <string name="voice_enroll_reset">Delete voice profile</string>
+    <string name="voice_enrolled_status">✅ Voice profile enrolled</string>
+    <string name="voice_not_enrolled_status">⚠️ No voice profile yet (high-risk actions run without voice verification)</string>
+
+    <string name="foreground_channel_name">Oraql background mode</string>
+    <string name="foreground_channel_description">Shows that Oraql is running in the background</string>
+    <string name="foreground_notification_text">Oraql is ready — tap to talk</string>
+    <string name="foreground_action_talk">Talk</string>
+    <string name="foreground_action_stop">Stop</string>
+    <string name="service_start">Start Oraql in background</string>
+    <string name="service_stop">Stop Oraql</string>
+    <string name="service_push_to_talk">Talk (push-to-talk)</string>
+    <string name="service_running_status">✅ Oraql is running in background</string>
+    <string name="service_not_running_status">⚪ Oraql is not started yet</string>
+
+    <string name="wake_word_title">Wake-word (say "Oraql")</string>
+    <string name="wake_word_warning">⚠️ When enabled, Oraql continuously listens through the microphone and sends each listening cycle to Google\'s online speech-recognition service. This drains battery noticeably and needs an internet connection. Only enable it if you really need it.</string>
+    <string name="wake_word_enable">Enable wake-word</string>
+    <string name="wake_word_disable">Disable wake-word</string>
+    <string name="wake_word_enabled_status">✅ Wake-word enabled — say "Oraql"</string>
+    <string name="wake_word_disabled_status">⚪ Wake-word off — use the microphone button</string>
+
+    <string name="offline_stt_title">Offline speech recognition (no internet)</string>
+    <string name="offline_stt_not_supported">⚪ No offline model is available yet for "%1$s" (currently only English and Russian).</string>
+    <string name="offline_stt_not_downloaded">⚪ Offline model not downloaded yet (~40 MB, one-time).</string>
+    <string name="offline_stt_downloaded_off">⚪ Offline model is ready but not in use (currently online mode).</string>
+    <string name="offline_stt_downloaded_on">✅ Offline mode enabled — works without internet.</string>
+    <string name="offline_stt_download_button">Download offline model (~40 MB)</string>
+    <string name="offline_stt_downloading">Downloading: %1$d%%</string>
+    <string name="offline_stt_download_failed">Could not download the model. Check your connection and try again.</string>
+    <string name="offline_stt_download_success">Model downloaded successfully.</string>
+    <string name="offline_stt_enable">Switch to offline mode</string>
+    <string name="offline_stt_disable">Switch back to online mode</string>
+    <string name="offline_stt_delete_model">Delete model</string>
+
+    <string name="speaker_model_title">Neural model for voice verification</string>
+    <string name="speaker_model_explanation">By default, Oraql checks your voice with a simplified (approximate) method. For more accurate verification, you can import your own speaker-embedding .tflite file.</string>
+    <string name="speaker_model_installed_status">✅ A real neural model is installed — more accurate verification is in use.</string>
+    <string name="speaker_model_not_installed_status">⚪ Currently using the simplified (spectral) method.</string>
+    <string name="speaker_model_import">Import .tflite model</string>
+    <string name="speaker_model_import_success">Model imported successfully. Please re-enroll your voice.</string>
+    <string name="speaker_model_import_failed">Could not import the model — the file may be in the wrong format.</string>
+    <string name="speaker_model_delete">Delete model</string>
+    <string name="speaker_model_reenroll_notice">The model changed, so your voice profile no longer matches — please re-enroll.</string>
+    <string name="ai_declined_by_user">Understood, I won\'t send this to the AI.</string>
+    <string name="ai_unreachable">I couldn\'t reach any AI service right now. Please try again later.</string>
+    <string name="ai_no_keys_configured">No AI API key has been entered yet. Please enter a Claude or GPT key on the app\'s home screen.</string>
+    <string name="ai_no_internet">It looks like there\'s no internet connection. Please check your connection and try again.</string>
+    <string name="ai_invalid_key">The entered API key seems invalid or expired. Please check it and enter it again.</string>
+    <string name="ai_rate_limited">The AI service is temporarily receiving too many requests. Please wait a bit and try again.</string>
+
+    <string name="onboarding_language_title">Welcome!</string>
+    <string name="onboarding_language_explanation">First, which language would you like to talk to Oraql in?</string>
+    <string name="onboarding_accessibility_title">Controlling your device</string>
+    <string name="onboarding_accessibility_explanation">Oraql needs the Accessibility service to open apps and tap buttons for you. This is optional — you can enable it later too. You\'ll be asked to confirm every action separately.</string>
+    <string name="onboarding_microphone_title">Voice control</string>
+    <string name="onboarding_microphone_explanation">Microphone permission is needed so you can give commands by speaking.</string>
+    <string name="onboarding_microphone_grant">Grant microphone permission</string>
+    <string name="onboarding_api_key_title">AI service</string>
+    <string name="onboarding_api_key_explanation">A Claude API key (from anthropic.com) is needed for Oraql to give smart answers. You can also add this later.</string>
+    <string name="plan_reminder_channel_name">Oraql — plan reminders</string>
+    <string name="plan_reminder_title">Oraql reminder</string>
+    <string name="plan_created">Plan saved.</string>
+    <string name="plan_invalid_datetime">Sorry, I couldn\'t understand the date/time. Please say it more clearly.</string>
+    <string name="plans_title">Plans</string>
+    <string name="plans_empty">No plans yet. Tell Oraql by voice, e.g.: "I have a meeting tomorrow at 9, remind me".</string>
+    <string name="plans_delete">Delete</string>
+    <string name="plans_mark_done">Mark as done</string>
+    <string name="plans_calendar_permission_explanation">Oraql needs calendar access (read-only, never modifies anything) to include calendar events in its plan analysis. This is optional.</string>
+    <string name="plans_grant_calendar_permission">Grant calendar permission</string>
+    <string name="view_plans">View plans</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="biometric_lock_prompt_subtitle">Confirm your identity to continue</string>
+
+    <string name="action_desc_open_app">Open the app \"%1$s\"</string>
+    <string name="action_desc_send_sms">Send SMS: \"%1$s\" → %2$s</string>
+    <string name="action_desc_tap_on_screen">Tap on screen: %1$s</string>
+    <string name="action_desc_open_url">Open web page: %1$s</string>
+    <string name="action_desc_send_text_to_ai">Send text to AI server for analysis: \"%1$s\"</string>
+    <string name="action_desc_read_contacts">Read contact list</string>
+    <string name="action_desc_change_setting">Change system setting: %1$s</string>
+    <string name="action_desc_create_plan">Add plan: \"%1$s\" — %2$s</string>
+    <string name="action_desc_show_plans">Show plans: %1$s</string>
+    <string name="action_desc_web_search">Search the internet: \"%1$s\"</string>
+
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_finish">Done</string>
+</resources>
