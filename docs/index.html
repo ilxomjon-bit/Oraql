@@ -35,18 +35,20 @@
 <body>
 
 <h1>Oraql — Maxfiylik siyosati</h1>
-<p class="updated">Oxirgi yangilanish: 2026-12-28</p>
+<p class="updated">Oxirgi yangilanish: 2026-12-31</p>
 
 <p>Ushbu hujjat &laquo;Oraql&raquo; (kod nomi: Jarvis Assistant, <code>com.jarvis.assistant</code>)
 ilovasining foydalanuvchi ma'lumotlari bilan qanday ishlashini tushuntiradi.</p>
 
 <h2>1. Umumiy printsip</h2>
 <p>Oraql — <strong>qurilmada ishlaydigan</strong> (on-device) yordamchi. U hech qanday
-ma'lumotni ishlab chiquvchining serveriga yoki uchinchi shaxslarga
-<strong>yubormaydi</strong>, bitta istisnodan tashqari: foydalanuvchi AI yordamchisidan
-maslahat so'raganda, gaplashgan matn tanlangan AI xizmatiga (hozircha
-Anthropic Claude) yuboriladi — va bu har doim foydalanuvchining alohida
-tasdig'i (Ha/Yo'q dialogi) bilan amalga oshadi.</p>
+ma'lumotni ishlab chiquvchining serveriga <strong>yubormaydi</strong>. Faqat
+quyidagi aniq holatlarda, har safar foydalanuvchining alohida tasdig'i
+(Ha/Yo'q dialogi) bilan, uchinchi tomon xizmatlariga ma'lumot yuboriladi:
+AI yordamchisidan maslahat so'ralganda (Anthropic Claude, yoki
+foydalanuvchi sozlagan bo'lsa OpenAI zaxira sifatida), va foydalanuvchi
+Internetdan biror narsa qidirishni so'raganda (qidiruv so'zi brauzerda
+ochiladi).</p>
 
 <h2>2. Ilova to'playdigan/ishlatadigan ma'lumotlar</h2>
 <table>
@@ -60,6 +62,11 @@ tasdig'i (Ha/Yo'q dialogi) bilan amalga oshadi.</p>
 <tr><td>SMS matni/raqami</td><td>Faqat tizimning SMS ilovasiga oldindan to'ldirib uzatiladi — ilova o'zi SMS yubormaydi</td><td>Yo'q, ilova tomonidan yuborilmaydi; yuborishni foydalanuvchi SMS ilovasida o'zi tasdiqlaydi</td><td>Foydalanuvchi nomidan SMS loyihasini tayyorlash — yuborish faqat foydalanuvchi qo'li bilan</td></tr>
 <tr><td>Rejalar/eslatmalar (ovoz orqali yaratilgan)</td><td>Qurilmada, Room (mahalliy SQLite)</td><td>Yo'q, hech qachon</td><td>Foydalanuvchiga keyinroq eslatish, o'z rejalarini ko'rishi uchun</td></tr>
 <tr><td>Taqvim voqealari (ixtiyoriy, faqat ruxsat berilsa)</td><td>Qurilmaning o'zidagi taqvim ilovasi</td><td>Yo'q, hech qachon — faqat O'QILADI, o'zgartirilmaydi</td><td>Rejalarni mavjud taqvim bilan birga tahlil qilish ("bugun/bu hafta nima bor")</td></tr>
+<tr><td>Internetda qidirish so'zi</td><td>—</td><td>Ha, qidiruv tizimiga (brauzerda ochiladi), faqat tasdiqdan keyin</td><td>Foydalanuvchi so'ragan qidiruvni bajarish</td></tr>
+<tr><td>Suhbat xotirasi (oxirgi ~20 almashinuv)</td><td>Qurilmada, SharedPreferences</td><td>Yo'q, hech qachon</td><td>AI javoblarida oldingi kontekstni eslab qolish; &laquo;Tarixni tozalash&raquo; bilan o'chiriladi</td></tr>
+<tr><td>Avariya (crash) jurnali</td><td>Qurilmada, oddiy matn fayl</td><td>Yo'q, avtomatik emas — faqat foydalanuvchi o'zi &laquo;Yuborish&raquo; tugmasini bosib, o'z elektron pochta ilovasi orqali yuborsa</td><td>Nosozlikni ishlab chiquvchiga bildirish, faqat foydalanuvchi xohlasa</td></tr>
+<tr><td>&laquo;Panika so'zi&raquo; (foydalanuvchi o'zi kiritgan ibora)</td><td>Qurilmada</td><td>Yo'q, hech qachon</td><td>Aytilsa, barcha sezgir ma'lumotni (API kalitlar, tarix, rejalar, ovoz profili) darhol o'chirish</td></tr>
+<tr><td>Biometrik qulf holati</td><td>Qurilmada, Android'ning o'z BiometricPrompt/Keystore tizimi orqali</td><td>Yo'q, hech qachon — ilova barmoq izi/yuz ma'lumotini o'zi ko'rmaydi</td><td>Ilova ekranini qulflash</td></tr>
 </table>
 
 <h2>3. Hech qachon yig'ilmaydigan/yuborilmaydigan narsalar</h2>
@@ -77,10 +84,11 @@ tasdig'i (Ha/Yo'q dialogi) bilan amalga oshadi.</p>
   <ul>
     <li>Amallar tarixini o'chirishi (&laquo;Tarixni tozalash&raquo; tugmasi),</li>
     <li>Ovoz profilini o'chirishi,</li>
-    <li>Claude API kalitini o'chirishi,</li>
+    <li>Claude/OpenAI API kalitlarini o'chirishi,</li>
     <li>Wake-word va offline modelni o'chirib qo'yishi mumkin,</li>
     <li>Rejalarini istalgan vaqt o'chirishi yoki bajarildi deb belgilashi,</li>
-    <li>Taqvim ruxsatini bermasligi yoki keyin bekor qilishi mumkin — bu ixtiyoriy.</li>
+    <li>Taqvim ruxsatini bermasligi yoki keyin bekor qilishi mumkin — bu ixtiyoriy,</li>
+    <li>O'zi belgilagan &laquo;panika so'zi&raquo;ni aytib, barcha sezgir ma'lumotni (API kalitlar, tarix, suhbat xotirasi, rejalar, ovoz profili) bir zumda va ovozsiz o'chirishi mumkin.</li>
   </ul>
 </li>
 </ul>
@@ -91,6 +99,7 @@ tasdig'i (Ha/Yo'q dialogi) bilan amalga oshadi.</p>
 <li><strong>OpenAI (GPT) API</strong> — ixtiyoriy zaxira (fallback) xizmat, faqat Claude ishlamay qolgan va foydalanuvchi GPT kalitini kiritgan holatda ishlatiladi. <a href="https://openai.com/policies/privacy-policy">OpenAI maxfiylik siyosati</a></li>
 <li><strong>Google nutq-tanish xizmati</strong> (standart, onlayn rejimda) — ovoz Google'ga yuboriladi, matnga aylantirish uchun. <a href="https://policies.google.com/privacy">Google maxfiylik siyosati</a></li>
 <li><strong>Vosk (offline rejim)</strong> — hech narsa tashqariga yuborilmaydi, model qurilmada ishlaydi.</li>
+<li><strong>Qidiruv tizimi</strong> (masalan Google Search) — faqat foydalanuvchi &laquo;internetdan qidir&raquo; deb so'rasa va tasdiqlasa, qidiruv so'zi brauzerda ochiladi.</li>
 </ul>
 
 <h2>6. Bolalar maxfiyligi</h2>
