@@ -45,10 +45,12 @@ ilovasining foydalanuvchi ma'lumotlari bilan qanday ishlashini tushuntiradi.</p>
 ma'lumotni ishlab chiquvchining serveriga <strong>yubormaydi</strong>. Faqat
 quyidagi aniq holatlarda, har safar foydalanuvchining alohida tasdig'i
 (Ha/Yo'q dialogi) bilan, uchinchi tomon xizmatlariga ma'lumot yuboriladi:
-AI yordamchisidan maslahat so'ralganda (Anthropic Claude, yoki
-foydalanuvchi sozlagan bo'lsa OpenAI zaxira sifatida), va foydalanuvchi
-Internetdan biror narsa qidirishni so'raganda (qidiruv so'zi brauzerda
-ochiladi).</p>
+AI yordamchisidan maslahat so'ralganda (asosiy xizmat — Anthropic Claude;
+agar foydalanuvchi o'zi kalit kiritgan bo'lsa, ixtiyoriy zaxira sifatida
+OpenAI, Google Gemini, xAI Grok, DeepSeek, Mistral AI, Alibaba Qwen, Groq,
+Perplexity, Cohere yoki Yandex GPT'dan BITTASI — har safar faqat bitta
+xizmatga), va foydalanuvchi Internetdan biror narsa qidirishni so'raganda
+(qidiruv so'zi brauzerda ochiladi).</p>
 
 <h2>2. Ilova to'playdigan/ishlatadigan ma'lumotlar</h2>
 <table>
@@ -84,7 +86,7 @@ ochiladi).</p>
   <ul>
     <li>Amallar tarixini o'chirishi (&laquo;Tarixni tozalash&raquo; tugmasi),</li>
     <li>Ovoz profilini o'chirishi,</li>
-    <li>Claude/OpenAI API kalitlarini o'chirishi,</li>
+    <li>Claude va har qanday ixtiyoriy zaxira AI (OpenAI, Gemini, Grok, DeepSeek, Mistral, Qwen, Groq, Perplexity, Cohere, Yandex GPT) API kalitlarini o'chirishi,</li>
     <li>Wake-word va offline modelni o'chirib qo'yishi mumkin,</li>
     <li>Rejalarini istalgan vaqt o'chirishi yoki bajarildi deb belgilashi,</li>
     <li>Taqvim ruxsatini bermasligi yoki keyin bekor qilishi mumkin — bu ixtiyoriy,</li>
@@ -96,7 +98,7 @@ ochiladi).</p>
 <h2>5. Uchinchi tomon xizmatlari</h2>
 <ul>
 <li><strong>Anthropic Claude API</strong> — asosiy AI xizmati, faqat foydalanuvchi tasdiqlagan xabarlar yuboriladi. <a href="https://www.anthropic.com/privacy">Anthropic maxfiylik siyosati</a></li>
-<li><strong>OpenAI (GPT) API</strong> — ixtiyoriy zaxira (fallback) xizmat, faqat Claude ishlamay qolgan va foydalanuvchi GPT kalitini kiritgan holatda ishlatiladi. <a href="https://openai.com/policies/privacy-policy">OpenAI maxfiylik siyosati</a></li>
+<li><strong>Ixtiyoriy zaxira (fallback) AI xizmatlari</strong> — faqat foydalanuvchi o'zi tegishli API kalitni kiritgan va Claude ishlamay qolgan holatda: OpenAI (GPT), Google Gemini, xAI Grok, DeepSeek, Mistral AI, Alibaba Qwen, Groq, Perplexity, Cohere, Yandex GPT. Har birining o'z maxfiylik siyosati amal qiladi.</li>
 <li><strong>Google nutq-tanish xizmati</strong> (standart, onlayn rejimda) — ovoz Google'ga yuboriladi, matnga aylantirish uchun. <a href="https://policies.google.com/privacy">Google maxfiylik siyosati</a></li>
 <li><strong>Vosk (offline rejim)</strong> — hech narsa tashqariga yuborilmaydi, model qurilmada ishlaydi.</li>
 <li><strong>Qidiruv tizimi</strong> (masalan Google Search) — faqat foydalanuvchi &laquo;internetdan qidir&raquo; deb so'rasa va tasdiqlasa, qidiruv so'zi brauzerda ochiladi.</li>
