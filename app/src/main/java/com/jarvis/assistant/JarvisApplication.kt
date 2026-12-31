@@ -19,6 +19,11 @@ class JarvisApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        // Foydalanuvchi tanlagan mavzu (kunduzgi/tungi/tizimga mos) har
+        // ishga tushishda, har qanday ekran ochilishidan OLDIN qo'llaniladi
+        // — shunda eski mavzuda bir lahza ko'rinib, keyin almashib ketish
+        // (yarqillash) bo'lmaydi.
+        com.jarvis.assistant.core.ThemePreferences.applySavedMode(this)
         val defaultHandler = Thread.getDefaultUncaughtExceptionHandler()
         Thread.setDefaultUncaughtExceptionHandler { thread, throwable ->
             try {

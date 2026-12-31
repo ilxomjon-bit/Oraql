@@ -413,6 +413,58 @@ class MainActivity : AppCompatActivity() {
             })
         })
 
+        // --- Mavzu (kun/tun/avtomatik) ---
+        // Avval ilova faqat tizim sozlamasiga ("Avtomatik jadval" ham shu
+        // yerda ishlaydi) qarab kun/tun o'rtasida o'tardi; endi foydalanuvchi
+        // ilovaning o'zidan ham tanlashi mumkin. Uchta tugma — bittasi doim
+        // "tanlangan" holatda (qalin chegara + aksent rang) ko'rinadi.
+        val themeCard = card(layout, "Mavzu")
+        val themeRow = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+        }
+        themeCard.addView(themeRow)
+
+        fun refreshThemeButtons(row: LinearLayout, current: com.jarvis.assistant.core.ThemePreferences.Mode) {
+            for (i in 0 until row.childCount) {
+                val btn = row.getChildAt(i) as Button
+                val mode = btn.tag as com.jarvis.assistant.core.ThemePreferences.Mode
+                val selected = mode == current
+                btn.background = ContextCompat.getDrawable(
+                    this,
+                    if (selected) R.drawable.bg_button_primary else R.drawable.bg_button_secondary
+                )
+                btn.setTextColor(
+                    ContextCompat.getColor(
+                        this,
+                        if (selected) R.color.oraql_on_accent else R.color.oraql_accent
+                    )
+                )
+            }
+        }
+
+        val themeOptions = listOf(
+            com.jarvis.assistant.core.ThemePreferences.Mode.LIGHT to "☀️ Kunduzgi",
+            com.jarvis.assistant.core.ThemePreferences.Mode.DARK to "🌙 Tungi",
+            com.jarvis.assistant.core.ThemePreferences.Mode.SYSTEM to "⚙️ Avtomatik"
+        )
+        themeOptions.forEach { (mode, label) ->
+            themeRow.addView(Button(this).apply {
+                text = label
+                tag = mode
+                layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                    .apply { marginEnd = 10 }
+                setOnClickListener {
+                    animateTap(this)
+                    com.jarvis.assistant.core.ThemePreferences.setMode(this@MainActivity, mode)
+                    refreshThemeButtons(themeRow, mode)
+                    // AppCompatDelegate.setDefaultNightMode o'zi recreate()ni
+                    // chaqiradi (agar rejim haqiqatan o'zgargan bo'lsa), shuning
+                    // uchun bu yerda qo'shimcha chaqiruv shart emas.
+                }
+            })
+        }
+        refreshThemeButtons(themeRow, com.jarvis.assistant.core.ThemePreferences.getMode(this))
+
         // --- Holat va ruxsatlar ---
         val permCard = card(layout, "Holat va ruxsatlar")
 
