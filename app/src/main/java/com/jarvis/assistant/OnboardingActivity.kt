@@ -61,6 +61,8 @@ class OnboardingActivity : AppCompatActivity() {
     private fun finishOnboarding() {
         OnboardingPreferences.setCompleted(this)
         startActivity(Intent(this, MainActivity::class.java))
+        @Suppress("DEPRECATION")
+        overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out)
         finish()
     }
 

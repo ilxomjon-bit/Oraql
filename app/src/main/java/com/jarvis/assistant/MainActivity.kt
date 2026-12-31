@@ -307,40 +307,102 @@ class MainActivity : AppCompatActivity() {
             setTypeface(typeface, android.graphics.Typeface.BOLD)
             setTextColor(ContextCompat.getColor(this@MainActivity, R.color.oraql_accent))
         })
+        // Karta paydo bo'lganda yengil fade-in — ekranning birdaniga emas,
+        // qismlar ketma-ket "jonlanib" chiqishi tuyg'usi uchun.
+        cardView.alpha = 0f
+        cardView.animate().alpha(1f).setDuration(220).setStartDelay(30).start()
         root.addView(cardView)
         return cardView
+    }
+
+    /**
+     * Activity ochilganda/yopilganda yengil fade o'tish — ekranlar orasida
+     * tizimning standart "sakrash" effekti o'rniga silliqroq tuyg'u uchun.
+     * Har ikki Activity ham shu metoddan foydalansa simmetrik ko'rinadi.
+     */
+    private fun startActivityWithFade(intent: Intent) {
+        startActivity(intent)
+        @Suppress("DEPRECATION")
+        overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out)
+    }
+
+    /**
+     * Kamroq diqqat tortadigan (ikkinchi darajali) tugma — gradient emas,
+     * yassi fon. Tezkor amallar qatori (Tarix/Rejalar/Maxfiylik) uchun,
+     * ular asosiy ovozli boshqaruv oqimidan ko'ra yordamchi ekranlar bo'lgani
+     * uchun vizual ravishda pastroq ierarxiyada turishi kerak.
+     */
+    private fun secondaryButton(text: String, onClick: () -> Unit): Button =
+        Button(this).apply {
+            this.text = text
+            background = ContextCompat.getDrawable(this@MainActivity, R.drawable.bg_button_secondary)
+            setTextColor(ContextCompat.getColor(this@MainActivity, R.color.oraql_accent))
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+            setOnClickListener { animateTap(this); onClick() }
+        }
+
+    /** Tugma bosilganda yengil "bosilib-qaytish" effekti (scale). */
+    private fun animateTap(view: android.view.View) {
+        view.animate().scaleX(0.94f).scaleY(0.94f).setDuration(80).withEndAction {
+            view.animate().scaleX(1f).scaleY(1f).setDuration(120).start()
+        }.start()
     }
 
     private fun renderUi() {
         val layout = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(32, 96, 32, 48)
+            setPadding(32, 72, 32, 48)
         }
 
-        layout.addView(TextView(this).apply {
-            text = "${getString(R.string.app_name)}\n\n${getString(R.string.main_intro)}"
-            textSize = 16f
+        // --- Sarlavha (hero) bo'limi — gradient fon, ilova nomi va qisqa
+        // tavsif. Ekranga kirishning birinchi taassuroti sifatida alohida
+        // ajralib turadi, oddiy matn qatori emas. ---
+        layout.addView(LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            background = android.graphics.drawable.GradientDrawable(
+                android.graphics.drawable.GradientDrawable.Orientation.TL_BR,
+                intArrayOf(
+                    ContextCompat.getColor(this@MainActivity, R.color.oraql_accent_gradient_start),
+                    ContextCompat.getColor(this@MainActivity, R.color.oraql_accent_gradient_end)
+                )
+            ).apply { cornerRadius = 32f }
+            setPadding(36, 36, 36, 36)
+            addView(TextView(this@MainActivity).apply {
+                text = getString(R.string.app_name)
+                textSize = 22f
+                setTypeface(typeface, android.graphics.Typeface.BOLD)
+                setTextColor(ContextCompat.getColor(this@MainActivity, R.color.oraql_on_accent))
+            })
+            addView(TextView(this@MainActivity).apply {
+                text = getString(R.string.main_intro)
+                textSize = 14f
+                setTextColor(ContextCompat.getColor(this@MainActivity, R.color.oraql_on_accent))
+                alpha = 0.92f
+                setPadding(0, 8, 0, 0)
+            })
         })
 
-        layout.addView(Button(this).apply {
-            text = getString(R.string.view_history)
-            setOnClickListener {
-                startActivity(Intent(this@MainActivity, HistoryActivity::class.java))
-            }
-        })
-        layout.addView(Button(this).apply {
-            text = getString(R.string.view_plans)
-            setOnClickListener {
-                startActivity(Intent(this@MainActivity, PlansActivity::class.java))
-            }
-        })
-        // Play Store talabiga ko'ra ham, foydalanuvchining o'zi ko'rishi uchun
-        // ham — maxfiylik siyosatining ommaviy (jonli) sahifasi bosh ekrandan
-        // bir tugma bilan ochiladi. Bu hech qanday maxsus tasdiq talab
-        // qilmaydi — shunchaki ilovaning o'z ommaviy hujjatini ochish.
-        layout.addView(Button(this).apply {
-            text = getString(R.string.privacy_policy)
-            setOnClickListener {
+        // --- Tezkor amallar — Tarix / Rejalar / Maxfiylik siyosati, bitta
+        // qatorda, kichikroq ikkinchi darajali tugmalar sifatida (oldin
+        // uchtasi ham to'liq kenglikdagi alohida tugmalar edi). ---
+        layout.addView(LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { topMargin = 24 }
+            val gap = 12
+            addView(secondaryButton(getString(R.string.view_history)) {
+                startActivityWithFade(Intent(this@MainActivity, HistoryActivity::class.java))
+            }.apply { (layoutParams as LinearLayout.LayoutParams).marginEnd = gap })
+            addView(secondaryButton(getString(R.string.view_plans)) {
+                startActivityWithFade(Intent(this@MainActivity, PlansActivity::class.java))
+            }.apply { (layoutParams as LinearLayout.LayoutParams).marginEnd = gap })
+            // Play Store talabiga ko'ra ham, foydalanuvchining o'zi ko'rishi
+            // uchun ham — maxfiylik siyosatining ommaviy (jonli) sahifasi
+            // bosh ekrandan bir tugma bilan ochiladi. Bu hech qanday maxsus
+            // tasdiq talab qilmaydi — shunchaki ilovaning o'z ommaviy
+            // hujjatini ochish.
+            addView(secondaryButton(getString(R.string.privacy_policy)) {
                 try {
                     startActivity(
                         Intent(Intent.ACTION_VIEW, android.net.Uri.parse(PRIVACY_POLICY_URL))
@@ -348,7 +410,7 @@ class MainActivity : AppCompatActivity() {
                 } catch (e: android.content.ActivityNotFoundException) {
                     Toast.makeText(this@MainActivity, PRIVACY_POLICY_URL, Toast.LENGTH_LONG).show()
                 }
-            }
+            })
         })
 
         // --- Holat va ruxsatlar ---
@@ -556,22 +618,107 @@ class MainActivity : AppCompatActivity() {
         // (•••) yashirin kiritiladi, "Ko'rsatish" tugmasi bilan vaqtincha
         // ochish mumkin.
         val keysCard = card(layout, "AI kalitlari")
+        // Qatorlar soni ko'paygani (Claude, GPT, Gemini, kelajakda yana
+        // boshqalar) sabab ekran cho'zilib ketmasligi uchun, bu bo'lim
+        // standart holatda YIG'ILGAN: faqat "API kalitni ulang" tugmasi
+        // ko'rinadi, bosilganda kalit qatorlari ochiladi/yopiladi.
+        val keyRowsContainer = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            visibility = android.view.View.GONE
+        }
+        var keysExpanded = false
+        val toggleKeysButton = Button(this).apply {
+            text = "API kalitni ulang"
+            setOnClickListener {
+                animateTap(this)
+                keysExpanded = !keysExpanded
+                keyRowsContainer.visibility = if (keysExpanded) android.view.View.VISIBLE else android.view.View.GONE
+                text = if (keysExpanded) "Yopish" else "API kalitni ulang"
+            }
+        }
+        keysCard.addView(toggleKeysButton)
+        keysCard.addView(keyRowsContainer)
+
         renderApiKeySection(
-            layout = keysCard,
+            layout = keyRowsContainer,
             title = "Claude API kaliti:",
             hint = "Yangi kalit: sk-ant-...",
             hasExisting = { ApiKeyStore.hasClaudeApiKey(this) },
             save = { ApiKeyStore.setClaudeApiKey(this, it) }
         )
-        // GPT (OpenAI) kaliti — Claude ishlamay qolsa (kalit yo'q yoki
-        // server xato bersa), AiBridge avtomatik shu provayderga o'tadi
-        // (GptProvider.kt). Ikkisi ham ixtiyoriy — faqat birortasi kerak.
+        // GPT (OpenAI) va Gemini (Google) kalitlari — Claude ishlamay qolsa
+        // (kalit yo'q yoki server xato bersa), AiBridge navbat bilan shu
+        // provayderlarga o'tadi (GptProvider.kt / GeminiProvider.kt).
+        // Uchalasi ham ixtiyoriy — faqat birortasi kerak.
         renderApiKeySection(
-            layout = keysCard,
+            layout = keyRowsContainer,
             title = "\nGPT (OpenAI) API kaliti — zaxira (fallback):",
             hint = "Yangi kalit: sk-...",
             hasExisting = { ApiKeyStore.hasOpenAiApiKey(this) },
             save = { ApiKeyStore.setOpenAiApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nGemini (Google) API kaliti — zaxira (fallback):",
+            hint = "Yangi kalit: AIza...",
+            hasExisting = { ApiKeyStore.hasGeminiApiKey(this) },
+            save = { ApiKeyStore.setGeminiApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nGrok (xAI) API kaliti — zaxira (fallback):",
+            hint = "Yangi kalit: xai-...",
+            hasExisting = { ApiKeyStore.hasGrokApiKey(this) },
+            save = { ApiKeyStore.setGrokApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nDeepSeek API kaliti — zaxira (fallback):",
+            hint = "Yangi kalit: sk-...",
+            hasExisting = { ApiKeyStore.hasDeepSeekApiKey(this) },
+            save = { ApiKeyStore.setDeepSeekApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nMistral AI API kaliti — zaxira (fallback):",
+            hint = "Yangi kalit...",
+            hasExisting = { ApiKeyStore.hasMistralApiKey(this) },
+            save = { ApiKeyStore.setMistralApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nQwen (Alibaba) API kaliti — zaxira (fallback):",
+            hint = "Yangi kalit: sk-...",
+            hasExisting = { ApiKeyStore.hasQwenApiKey(this) },
+            save = { ApiKeyStore.setQwenApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nGroq (Llama) API kaliti — zaxira (fallback):",
+            hint = "Yangi kalit: gsk_...",
+            hasExisting = { ApiKeyStore.hasGroqApiKey(this) },
+            save = { ApiKeyStore.setGroqApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nPerplexity API kaliti — zaxira (fallback):",
+            hint = "Yangi kalit: pplx-...",
+            hasExisting = { ApiKeyStore.hasPerplexityApiKey(this) },
+            save = { ApiKeyStore.setPerplexityApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nCohere API kaliti — zaxira (fallback):",
+            hint = "Yangi kalit...",
+            hasExisting = { ApiKeyStore.hasCohereApiKey(this) },
+            save = { ApiKeyStore.setCohereApiKey(this, it) }
+        )
+        renderApiKeySection(
+            layout = keyRowsContainer,
+            title = "\nYandex GPT API kaliti — zaxira (fallback, \"KALIT:FOLDER_ID\" shaklida):",
+            hint = "Yangi kalit: AQVN...:b1g...",
+            hasExisting = { ApiKeyStore.hasYandexGptApiKey(this) },
+            save = { ApiKeyStore.setYandexGptApiKey(this, it) }
         )
 
         // --- Ovoz profili ---

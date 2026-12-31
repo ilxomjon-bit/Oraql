@@ -3,7 +3,7 @@
     <string name="app_name">Oraql</string>
     <string name="accessibility_service_description">Oraqlga qurilmani boshqarish uchun shu ruxsat kerak. Har bir amal alohida tasdiqlanadi.</string>
 
-    <string name="main_intro">Oraql — sizning mustaqil yordamchingiz. U hech qanday amalni sizning roziligingizsiz bajarmaydi va shaxsiy maʼlumotlaringizni tarqatmaydi.</string>
+    <string name="main_intro">Oraql — sizning mustaqil yordamchingiz. U hech qanday amalni sizning roziligingizsiz bajarmaydi va shaxsiy ma\'lumotlaringizni tarqatmaydi.</string>
     <string name="open_accessibility_settings">Accessibility sozlamalarini ochish</string>
     <string name="choose_language">Tilni tanlang</string>
     <string name="view_history">Tarixni ko\'rish</string>
@@ -18,7 +18,7 @@
     <string name="consent_send_to_ai">Oraql bu xabarni tashqi AI xizmatiga yubormoqchi. Davom etasizmi?</string>
     <string name="consent_read_contacts">Oraql kontaktlar roʻyxatini oʻqimoqchi. Ruxsat berasizmi?</string>
     <string name="consent_change_setting">Oraql tizim sozlamasini oʻzgartirmoqchi. Ruxsat berasizmi?</string>
-    <string name="consent_warning_leaves_device">Diqqat: bu amal maʼlumotni qurilmadan tashqariga yuboradi.</string>
+    <string name="consent_warning_leaves_device">Diqqat: bu amal ma\'lumotni qurilmadan tashqariga yuboradi.</string>
     <string name="consent_warning_high_risk">Diqqat: bu yuqori xavfli amal.</string>
     <string name="action_approve">Ruxsat berish</string>
     <string name="action_deny">Rad etish</string>

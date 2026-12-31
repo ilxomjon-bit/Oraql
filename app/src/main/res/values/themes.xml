@@ -17,5 +17,20 @@
         <item name="android:navigationBarColor">@color/oraql_bg_dark</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="android:buttonStyle">@style/Widget.Oraql.Button</item>
+    </style>
+
+    <!-- Barcha oddiy Button()lar shu uslubni meros qiladi — gradient fon,
+         oq matn, kichik harf bilan (ALL CAPS o'chirilgan). -->
+    <style name="Widget.Oraql.Button" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/oraql_on_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
     </style>
 </resources>

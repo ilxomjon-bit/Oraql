@@ -36,7 +36,21 @@ class JarvisOrchestrator(
     // ikkala kalit ham yo'q bo'lsa, oddiygina "hech bir AI javob
     // bermadi" xatosi qaytadi (ai_unreachable string'i orqali
     // foydalanuvchiga aytiladi).
-    private val aiBridge: AiBridge = AiBridge(listOf(ClaudeProvider(context), GptProvider(context))),
+    private val aiBridge: AiBridge = AiBridge(
+        listOf(
+            ClaudeProvider(context),
+            GptProvider(context),
+            GeminiProvider(context),
+            GrokProvider(context),
+            DeepSeekProvider(context),
+            MistralProvider(context),
+            QwenProvider(context),
+            GroqProvider(context),
+            PerplexityProvider(context),
+            CohereProvider(context),
+            YandexGptProvider(context)
+        )
+    ),
     private val persona: Persona = DefaultPersona.jarvis
 ) {
     private val stt = SpeechToText(context)
@@ -303,10 +317,19 @@ class JarvisOrchestrator(
     private fun buildAiFailureMessage(e: Exception): String {
         val hasClaudeKey = ApiKeyStore.hasClaudeApiKey(context)
         val hasOpenAiKey = ApiKeyStore.hasOpenAiApiKey(context)
+        val hasGeminiKey = ApiKeyStore.hasGeminiApiKey(context)
+        val hasGrokKey = ApiKeyStore.hasGrokApiKey(context)
+        val hasDeepSeekKey = ApiKeyStore.hasDeepSeekApiKey(context)
+        val hasAnyOtherKey = ApiKeyStore.hasMistralApiKey(context) ||
+            ApiKeyStore.hasQwenApiKey(context) ||
+            ApiKeyStore.hasGroqApiKey(context) ||
+            ApiKeyStore.hasPerplexityApiKey(context) ||
+            ApiKeyStore.hasCohereApiKey(context) ||
+            ApiKeyStore.hasYandexGptApiKey(context)
 
-        // Eng keng tarqalgan va eng foydali holat: ikkala kalit ham umuman
+        // Eng keng tarqalgan va eng foydali holat: hech qanday kalit umuman
         // kiritilmagan — bu holda sabab aniq, boshqa tekshiruv kerak emas.
-        if (!hasClaudeKey && !hasOpenAiKey) {
+        if (!hasClaudeKey && !hasOpenAiKey && !hasGeminiKey && !hasGrokKey && !hasDeepSeekKey && !hasAnyOtherKey) {
             return context.getString(com.jarvis.assistant.R.string.ai_no_keys_configured)
         }
 
@@ -348,6 +371,15 @@ class JarvisOrchestrator(
     private suspend fun performPanicWipe() {
         com.jarvis.assistant.core.ApiKeyStore.clearClaudeApiKey(context)
         com.jarvis.assistant.core.ApiKeyStore.clearOpenAiApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearGeminiApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearGrokApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearDeepSeekApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearMistralApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearQwenApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearGroqApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearPerplexityApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearCohereApiKey(context)
+        com.jarvis.assistant.core.ApiKeyStore.clearYandexGptApiKey(context)
         com.jarvis.assistant.privacy.AuditLog.clear(context)
         com.jarvis.assistant.core.ConversationMemory.clear(context)
         com.jarvis.assistant.plans.PlanManager.clearAll(context)

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Oraql brend tugmasi — gradient fon (ikonkadagi ko'k→moviy o'tish) +
+     bosilganda to'lqinli (ripple) effekt. android:buttonStyle orqali
+     butun ilovadagi barcha Button()larga avtomatik qo'llaniladi. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="45"
+                android:startColor="@color/oraql_accent_gradient_start"
+                android:endColor="@color/oraql_accent_gradient_end" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+</ripple>

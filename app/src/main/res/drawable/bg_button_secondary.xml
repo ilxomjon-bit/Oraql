@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikkinchi darajali tugma uslubi (tezkor amallar qatori kabi kichik,
+     kamroq diqqat tortadigan tugmalar uchun) — gradient emas, yassi
+     yorug' fon, aksent rang matn. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#332E7DD1">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/oraql_surface_light" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+</ripple>

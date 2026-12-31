@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Oraql ilova ikonkasi — fon qatlami: Nano Banana 3 orqali yaratilgan
+     belgining o'z fon rangiga moslangan to'q rang. -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <solid android:color="#1B1F3B" />
+    <solid android:color="#0E1623" />
 </shape>

@@ -6,7 +6,15 @@
     <color name="oraql_surface_light">#2E3768</color>
     <color name="oraql_accent">#6FD3FF</color>
     <color name="oraql_accent_dark">#5BB8E8</color>
+    <!-- Gradient juftligi tunda — to'q ko'kdan ochroq havo-ko'kka, oq matn
+         har ikki uchida ham o'qilishi uchun yetarlicha to'q saqlanadi. -->
+    <color name="oraql_accent_gradient_start">#2E5FD1</color>
+    <color name="oraql_accent_gradient_end">#3FA8E0</color>
+    <color name="oraql_on_accent">#FFFFFF</color>
     <color name="oraql_text_primary">#F3F7FB</color>
     <color name="oraql_text_secondary">#B9C3DE</color>
     <color name="oraql_divider">#3A4370</color>
+    <color name="oraql_status_ok">#4FD39A</color>
+    <color name="oraql_status_warn">#E2B04E</color>
+    <color name="oraql_status_neutral">#8E97B8</color>
 </resources>
